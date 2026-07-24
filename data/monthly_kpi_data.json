@@ -1,0 +1,198 @@
+{
+    "months": [
+        "June 2026",
+        "July 2026",
+        "August 2026",
+        "September 2026",
+        "October 2026",
+        "November 2026",
+        "December 2026"
+    ],
+    "trendData": {
+        "labels": [
+            "Jun",
+            "Jul",
+            "Aug",
+            "Sep",
+            "Oct",
+            "Nov",
+            "Dec"
+        ],
+        "complianceRate": [
+            100,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+        ]
+    },
+    "monthData": {
+        "June 2026": {
+            "overallCompliance": "100%",
+            "complianceChange": "0%",
+            "totalMonitored": 1250,
+            "exceedances": 0,
+            "capaClosed": "100%",
+            "categories": [
+                {
+                    "name": "Water & Wastewater",
+                    "description": "Monitoring of treated effluent and ambient water.",
+                    "areas": [
+                        {
+                            "areaName": "MTP1",
+                            "monitoredPoints": 200,
+                            "pointName": "WW-01, WW-02",
+                            "numParameters": 15,
+                            "passed": 200,
+                            "failed": 0,
+                            "compliance": "100%",
+                            "status": "Achieved"
+                        },
+                        {
+                            "areaName": "MTP2",
+                            "monitoredPoints": 250,
+                            "pointName": "WW-03, WW-04",
+                            "numParameters": 15,
+                            "passed": 250,
+                            "failed": 0,
+                            "compliance": "100%",
+                            "status": "Achieved"
+                        }
+                    ]
+                },
+                {
+                    "name": "Air Emission",
+                    "description": "Stack emission testing (NOx, SOx, TSP).",
+                    "areas": [
+                        {
+                            "areaName": "MTP1",
+                            "monitoredPoints": 160,
+                            "pointName": "ST-01, ST-02",
+                            "numParameters": 12,
+                            "passed": 160,
+                            "failed": 0,
+                            "compliance": "100%",
+                            "status": "Achieved"
+                        },
+                        {
+                            "areaName": "MTP2",
+                            "monitoredPoints": 160,
+                            "pointName": "ST-03, ST-04",
+                            "numParameters": 12,
+                            "passed": 158,
+                            "failed": 2,
+                            "compliance": "98.7%",
+                            "status": "Warning"
+                        }
+                    ]
+                },
+                {
+                    "name": "Air Workplace",
+                    "description": "Indoor air quality and hazardous gas monitoring.",
+                    "areas": [
+                        {
+                            "areaName": "MTP1",
+                            "monitoredPoints": 75,
+                            "pointName": "AW-01",
+                            "numParameters": 5,
+                            "passed": 75,
+                            "failed": 0,
+                            "compliance": "100%",
+                            "status": "Achieved"
+                        },
+                        {
+                            "areaName": "MTP2",
+                            "monitoredPoints": 75,
+                            "pointName": "AW-02",
+                            "numParameters": 5,
+                            "passed": 75,
+                            "failed": 0,
+                            "compliance": "100%",
+                            "status": "Achieved"
+                        }
+                    ]
+                },
+                {
+                    "name": "Noise",
+                    "description": "Boundary and workplace noise level monitoring.",
+                    "areas": [
+                        {
+                            "areaName": "MTP1",
+                            "monitoredPoints": 40,
+                            "pointName": "NM-01",
+                            "numParameters": 3,
+                            "passed": 40,
+                            "failed": 0,
+                            "compliance": "100%",
+                            "status": "Achieved"
+                        },
+                        {
+                            "areaName": "MTP2",
+                            "monitoredPoints": 40,
+                            "pointName": "NM-02",
+                            "numParameters": 3,
+                            "passed": 40,
+                            "failed": 0,
+                            "compliance": "100%",
+                            "status": "Achieved"
+                        }
+                    ]
+                },
+                {
+                    "name": "Soil & Groundwater",
+                    "description": "Annual soil and underground water quality testing.",
+                    "areas": [
+                        {
+                            "areaName": "MTP1",
+                            "monitoredPoints": 125,
+                            "pointName": "GW-01",
+                            "numParameters": 25,
+                            "passed": 125,
+                            "failed": 0,
+                            "compliance": "100%",
+                            "status": "Achieved"
+                        },
+                        {
+                            "areaName": "MTP2",
+                            "monitoredPoints": 125,
+                            "pointName": "GW-02",
+                            "numParameters": 25,
+                            "passed": 125,
+                            "failed": 0,
+                            "compliance": "100%",
+                            "status": "Achieved"
+                        }
+                    ]
+                },
+                {
+                    "name": "Report Submission",
+                    "description": "Submission of mandatory environmental reports to authorities.",
+                    "areas": [
+                        {
+                            "areaName": "MTP1",
+                            "monitoredPoints": 3,
+                            "pointName": "EIA, Govt Reports",
+                            "numParameters": "-",
+                            "passed": 3,
+                            "failed": 0,
+                            "compliance": "100%",
+                            "status": "Achieved"
+                        },
+                        {
+                            "areaName": "MTP2",
+                            "monitoredPoints": 3,
+                            "pointName": "EIA, Govt Reports",
+                            "numParameters": "-",
+                            "passed": 3,
+                            "failed": 0,
+                            "compliance": "100%",
+                            "status": "Achieved"
+                        }
+                    ]
+                }
+            ]
+        }
+    }
+}

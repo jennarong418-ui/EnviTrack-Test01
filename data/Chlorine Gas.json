@@ -1,0 +1,546 @@
+[
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "1-Apr-12",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.48,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2012-04-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "1-Oct-12",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 1.9,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2012-10-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "1-Apr-13",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.29,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2013-04-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "1-Oct-13",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.3,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2013-10-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "23-Apr-14",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.1,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2014-04-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "9-Oct-14",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.87,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2014-10-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "29-Apr-15",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.82,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2015-04-29T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "18-Nov-15",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 1.19,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2015-11-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "28-Apr-16",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.19,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2016-04-28T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "11-Nov-16",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 3.68,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2016-11-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "24-Apr-17",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.97,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2017-04-24T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "11-Oct-17",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 1.24,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2017-10-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "28-Jun-18",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 1.97,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2018-06-28T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "5-Oct-18",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.43,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2018-10-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "19-Apr-19",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 1.9,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2019-04-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "3-Oct-19",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 1.37,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2019-10-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "13-May-20",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.21,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2020-05-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "18-Sep-20",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.99,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2020-09-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "29-Apr-21",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.02,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2021-04-29T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "4-Nov-21",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.13,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2021-11-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "25-May-22",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.14,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2022-05-25T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "8-Sep-22",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.01,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2022-09-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "14-Mar-23",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.58,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2023-03-14T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "18-Sep-23",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.78,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2023-09-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "14-Mar-24",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.01,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2024-03-14T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "8-Sep-24",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.68,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2024-09-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "23-Apr-25",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.5,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2025-04-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "7-Apr-26",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 1.33,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2026-04-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 9.86,
+      "Standard (MOI)": 30
+    },
+    "Date": "11-Mar-26",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-1, 2, 3",
+    "Parameter": "Chorine Gas",
+    "Result": 0.03,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "9.86",
+    "Standard (MOI)": "30",
+    "DateObj": "2026-03-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 8.77,
+      "Standard (MOI)": 30
+    },
+    "Date": "11-Jul-25",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-5",
+    "Parameter": "Chorine Gas",
+    "Result": 0.84,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "8.77",
+    "Standard (MOI)": "30",
+    "DateObj": "2025-07-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 8.77,
+      "Standard (MOI)": 30
+    },
+    "Date": "11-Oct-25",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-5",
+    "Parameter": "Chorine Gas",
+    "Result": 0.09,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "8.77",
+    "Standard (MOI)": "30",
+    "DateObj": "2025-10-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "Chlorine Gas",
+    "Standards": {
+      "Standard (EIA)": 8.77,
+      "Standard (MOI)": 30
+    },
+    "Date": "9-Mar-26",
+    "Location": "MTP2",
+    "Type": "Stack",
+    "Samping Point": "Cl2 Scrubber RCA-5",
+    "Parameter": "Chorine Gas",
+    "Result": 0.05,
+    "Unit": "mg/Nm3",
+    "Standard (EIA)": "8.77",
+    "Standard (MOI)": "30",
+    "DateObj": "2026-03-09T00:00:00.000Z"
+  }
+]

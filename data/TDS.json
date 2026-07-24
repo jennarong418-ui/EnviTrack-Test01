@@ -1,0 +1,8190 @@
+[
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-Jan-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-01-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "3-Feb-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 520,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-02-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Mar-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 1700,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-03-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "7-Apr-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 323,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-04-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "13-May-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 360,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-05-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "9-Jun-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 376,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-06-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Jul-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 340,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-07-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "5-Aug-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 308,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-08-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "9-Sep-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 420,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-09-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-Oct-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 186,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-10-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "7-Nov-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 364,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-11-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Dec-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 292,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2011-12-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "9-Jan-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 372,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-01-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-Feb-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 396,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-02-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "9-Mar-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 280,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-03-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-Apr-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 256,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-04-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-May-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 416,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-05-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Jun-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 548,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-06-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-Jul-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 348,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-07-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "9-Aug-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 400,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-08-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "13-Sep-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 950,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-09-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-Oct-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 212,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-10-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "9-Nov-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 256,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-11-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-Dec-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 248,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2012-12-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "7-Jan-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 184,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-01-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "7-Feb-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 320,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-02-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-Mar-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 324,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-03-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "5-Apr-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 194,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-04-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "7-May-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 460,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-05-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6-Jun-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 248,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-06-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "2-Jul-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 372,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-07-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Aug-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 200,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-08-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "3-Sep-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 312,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-09-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-Oct-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 364,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-10-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-Nov-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 424,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-11-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-Dec-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 12400,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2013-12-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Jan-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 320,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-01-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-Feb-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 620,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-02-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-Mar-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 388,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-03-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "2-Apr-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 540,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-04-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6-May-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 344,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-05-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6-Jun-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 360,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-06-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Jul-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 268,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-07-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "5-Aug-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 344,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-08-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "9-Sep-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 332,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-09-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-Oct-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 392,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-10-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-Nov-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 240,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-11-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "3-Dec-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 336,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2014-12-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12/1/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 308,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-11-30T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "5/2/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 388,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-05-01T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "5/3/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 368,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-05-02T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "2/4/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 416,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-02-03T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11/5/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 670,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-11-04T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4/6/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 360,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-04-05T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6/7/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 288,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-06-06T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "3/8/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 236,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-03-07T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8/9/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 212,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-08-08T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8/10/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-08-09T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "3/11/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 336,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-03-10T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "3/12/2015",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 264,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2015-03-11T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "5/1/2016",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 272,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-04-30T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "2-Feb-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 320,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-02-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8/3/2016",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 372,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-08-02T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "1/4/2016",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 292,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-01-03T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6/5/2016",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 264,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-06-04T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "7/6/2016",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 170,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-07-05T17:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "1-Jul-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 220,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-07-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "3-Aug-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 364,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-08-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-Aug-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 436,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-08-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-09-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 372,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-09-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-09-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 416,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-09-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-10-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 384,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-10-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-10-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 536,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-10-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "04-11-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 344,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-11-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-11-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 348,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-11-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "14-11-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 304,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-11-14T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-12-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 228,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2016-12-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "13-01-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 212,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-01-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "23-01-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 304,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-01-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "03-02-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 292,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-02-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-02-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 416,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-02-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-03-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 424,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-03-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-03-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 300,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-03-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "03-04-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 384,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-04-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "24-04-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 292,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-04-24T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "03-05-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 396,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-05-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "23-05-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 480,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-05-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "01-06-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 184,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-06-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-06-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 480,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-06-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "06-07-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 348,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-07-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-07-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 304,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-07-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "01-08-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 308,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-08-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "24-08-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 280,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-08-24T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "01-09-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 520,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-09-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "22-09-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 436,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-09-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-10-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 340,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-10-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-10-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 304,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-10-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "02-11-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 284,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-11-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "23-11-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 344,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-11-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "04-12-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 376,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-12-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-12-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 344,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2017-12-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "04-01-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 380,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-01-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "30-01-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 260,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-01-30T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "05-02-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 252,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-02-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "22-02-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 240,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-02-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "05-03-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 372,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-03-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "22-03-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 252,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-03-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "02-04-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 192,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-04-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-04-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 356,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-04-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-05-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 360,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-05-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "23-05-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 240,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-05-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "07-06-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 224,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-06-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "25-06-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 364,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-06-25T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "03-07-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 380,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-07-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-07-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 364,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-07-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "02-08-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 344,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-08-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-08-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 870,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-08-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "03-09-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 452,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-09-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-09-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 264,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-09-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "02-10-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 240,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-10-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-10-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 355,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-10-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "02-11-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 277,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-11-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-11-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 308,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-11-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "04-12-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 246,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-12-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-12-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 141,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2018-12-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "03-01-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 185,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-01-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "24-01-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 296,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-01-24T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "04-02-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 304,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-02-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-02-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 300,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-02-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "04-03-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 491,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-03-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-03-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 308,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-03-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "05-04-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 339,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-04-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "25-04-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 379,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-04-25T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "02-05-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 348,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-05-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-05-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 204,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-05-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "05-06-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 286,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-06-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-06-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 450,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-06-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "02-07-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 391,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-07-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-07-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 336,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-07-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "02-08-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 360,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-08-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "22-08-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 362,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-08-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "06-09-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 560,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-09-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-09-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 316,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-09-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-10-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 112,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-10-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-10-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 272,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-10-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-11-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 480,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-11-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-11-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 260,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-11-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "04-12-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 288,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-12-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-12-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 276,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2019-12-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "09-01-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 292,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-01-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "24-01-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 380,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-01-24T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "07-02-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 430,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-02-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-02-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 452,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-02-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "04-03-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 300,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-03-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-03-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 412,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-03-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "06-04-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 428,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-04-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "23-04-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 260,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-04-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-05-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-05-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "28-05-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 700,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-05-28T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-06-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 452,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-06-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-06-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 436,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-06-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "09-07-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 328,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-07-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "23-07-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 428,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-07-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-08-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 470,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-08-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-08-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 430,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-08-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "2-09-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 392,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-09-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-09-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 272,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-09-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-10-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 368,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-10-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "26-10-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 432,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-10-26T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-11-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 520,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-11-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "26-11-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-11-26T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "02-12-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 450,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-12-02T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-12-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 400,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2020-12-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "05-01-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-01-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-01-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 412,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-01-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "04-02-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 216,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-02-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-02-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 396,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-02-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-03-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 348,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-03-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-03-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 292,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-03-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-04-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 320,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-04-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "22-04-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 392,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-04-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "13-05-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 428,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-05-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-05-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 428,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-05-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "07-06-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 584,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-06-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-06-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 640,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-06-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "05-07-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 472,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-07-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "22-07-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 424,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-07-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-08-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 460,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-08-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-08-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 496,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-08-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-09-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 408,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-09-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "23-09-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-09-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "06-10-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 344,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-10-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "14-10-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 492,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-10-14T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-11-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 392,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-11-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-11-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 316,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-11-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-12-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 456,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-12-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "23-12-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 260,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2021-12-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "13-01-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 396,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-01-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-01-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 425,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-01-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-02-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 384,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-02-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "24-02-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 364,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-02-24T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-03-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 460,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-03-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-03-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 444,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-03-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "07-04-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 260,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-04-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-04-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 472,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-04-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "09-05-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 408,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-05-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-05-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 416,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-05-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-06-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 464,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-06-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-06-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 516,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-06-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "07-07-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 468,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-07-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "26-07-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 496,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-07-26T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "05-08-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 580,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-08-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-08-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-08-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "13-09-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 764,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-09-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-09-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 540,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-09-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "06-10-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 444,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-10-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "26-10-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 552,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-10-26T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-11-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 468,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-11-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-11-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 572,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-11-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-12-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 484,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-12-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "23-12-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 468,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2022-12-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "13-01-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 468,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-01-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-01-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 544,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-01-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "9-02-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 444,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-02-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-02-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 480,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-02-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-03-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 524,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-03-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-03-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 524,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-03-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "05-04-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 520,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-04-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-04-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 464,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-04-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-05-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 444,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-05-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-05-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 420,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-05-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "09-06-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 476,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-06-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-06-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 480,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-06-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "07-07-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 408,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-07-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-07-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 508,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-07-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-08-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 468,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-08-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-08-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 400,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-08-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-09-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 456,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-09-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-09-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 392,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-09-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6-10-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 396,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-10-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-10-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 432,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-10-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-11-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 516,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-11-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "13-11-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 484,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-11-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6-12-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 436,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-12-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "25-12-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 348,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-12-25T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-01-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 456,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-01-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-01-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 524,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-01-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-02-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 520,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-02-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-02-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-02-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-03-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 524,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-03-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-03-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 488,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-03-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "05-04-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 296,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-04-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-04-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 536,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-04-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-05-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 596,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-05-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-05-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 516,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-05-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-06-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 564,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-06-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-06-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 612,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-06-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-07-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 550,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-07-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-07-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 436,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-07-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-08-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 488,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-08-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "30-08-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 480,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-08-30T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-09-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-09-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-09-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 530,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-09-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "09-10-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 480,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-10-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-10-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 504,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-10-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "5-11-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 460,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-11-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "14-11-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 620,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-11-14T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-12-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 508,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-12-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-12-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 620,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-12-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "7-01-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 460,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-01-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-01-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 660,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-01-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6-02-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-02-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-02-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 520,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-02-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-03-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 532,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-03-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-03-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 350,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-03-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-04-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 364,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-04-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-04-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 300,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-04-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "13-05-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 444,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-05-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-05-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 400,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-05-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-06-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 376,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-06-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-06-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 760,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-06-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-07-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 412,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-07-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-07-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-07-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "07-08-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 480,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-08-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "22-08-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 336,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-08-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "04-09-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 436,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-09-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "22-09-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 484,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-09-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-10-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 360,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-10-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-10-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 504,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-10-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-11-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 408,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-11-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-11-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 432,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-11-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "04-12-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 468,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-12-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-12-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 500,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-12-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "7-Jan-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 408,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-01-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-Jan-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 508,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6-Feb-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 496,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-02-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-Feb-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 464,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-02-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-Mar-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 436,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-03-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-Mar-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 340,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-03-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Apr-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 520,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-04-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-Apr-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 444,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-04-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "1-Mar-08",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17134,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2008-03-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "1-Nov-08",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 21978,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2008-11-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "1-Mar-09",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 13634,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2009-03-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "1-Nov-09",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 18420,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2009-11-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "1-Mar-10",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 8010.2,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2010-03-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "1-Nov-10",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 21550.1,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2010-11-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "1-Apr-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 16889,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2011-04-01T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "3-Nov-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 13111,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2011-11-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "8-Dec-11",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 13060,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2011-12-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "9-Jan-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 15060,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2012-01-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "3-Apr-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 20430,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2012-04-03T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "30-Sep-12",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 10670,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2012-09-30T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "5-Apr-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 29220,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2013-04-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "21-Oct-13",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 14350,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2013-10-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 30000
+    },
+    "Date": "22-Apr-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 11020,
+    "Unit": "mg/L",
+    "Standard": "30000",
+    "DateObj": "2014-04-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 45750
+    },
+    "Date": "30-Jul-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 16000,
+    "Unit": "mg/L",
+    "Standard": "45750",
+    "DateObj": "2014-07-30T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 51890
+    },
+    "Date": "18-Aug-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 38000,
+    "Unit": "mg/L",
+    "Standard": "51890",
+    "DateObj": "2014-08-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 60580
+    },
+    "Date": "17-Sep-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 13700,
+    "Unit": "mg/L",
+    "Standard": "60580",
+    "DateObj": "2014-09-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42010
+    },
+    "Date": "10-Oct-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17970,
+    "Unit": "mg/L",
+    "Standard": "42010",
+    "DateObj": "2014-10-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40150
+    },
+    "Date": "7-Nov-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 22410,
+    "Unit": "mg/L",
+    "Standard": "40150",
+    "DateObj": "2014-11-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38380
+    },
+    "Date": "16-Dec-14",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 20250,
+    "Unit": "mg/L",
+    "Standard": "38380",
+    "DateObj": "2014-12-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39340
+    },
+    "Date": "17-Jan-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 16700,
+    "Unit": "mg/L",
+    "Standard": "39340",
+    "DateObj": "2015-01-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42760
+    },
+    "Date": "17-Feb-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 8180,
+    "Unit": "mg/L",
+    "Standard": "42760",
+    "DateObj": "2015-02-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 43600
+    },
+    "Date": "19-Mar-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 30050,
+    "Unit": "mg/L",
+    "Standard": "43600",
+    "DateObj": "2015-03-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39890
+    },
+    "Date": "22-Apr-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 18520,
+    "Unit": "mg/L",
+    "Standard": "39890",
+    "DateObj": "2015-04-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39890
+    },
+    "Date": "14-May-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 30520,
+    "Unit": "mg/L",
+    "Standard": "39890",
+    "DateObj": "2015-05-14T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 37500
+    },
+    "Date": "19-May-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 20450,
+    "Unit": "mg/L",
+    "Standard": "37500",
+    "DateObj": "2015-05-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41950
+    },
+    "Date": "18-Jun-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 14080,
+    "Unit": "mg/L",
+    "Standard": "41950",
+    "DateObj": "2015-06-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38690
+    },
+    "Date": "23-Jul-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 23250,
+    "Unit": "mg/L",
+    "Standard": "38690",
+    "DateObj": "2015-07-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 43400
+    },
+    "Date": "21-Aug-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 19080,
+    "Unit": "mg/L",
+    "Standard": "43400",
+    "DateObj": "2015-08-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42050
+    },
+    "Date": "22-Sep-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 30900,
+    "Unit": "mg/L",
+    "Standard": "42050",
+    "DateObj": "2015-09-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41150
+    },
+    "Date": "16-Oct-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 14860,
+    "Unit": "mg/L",
+    "Standard": "41150",
+    "DateObj": "2015-10-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 37300
+    },
+    "Date": "18-Nov-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 11040,
+    "Unit": "mg/L",
+    "Standard": "37300",
+    "DateObj": "2015-11-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 37850
+    },
+    "Date": "22-Dec-15",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 25650,
+    "Unit": "mg/L",
+    "Standard": "37850",
+    "DateObj": "2015-12-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39750
+    },
+    "Date": "20-Jan-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 23650,
+    "Unit": "mg/L",
+    "Standard": "39750",
+    "DateObj": "2016-01-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41300
+    },
+    "Date": "15-Feb-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 15560,
+    "Unit": "mg/L",
+    "Standard": "41300",
+    "DateObj": "2016-02-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41400
+    },
+    "Date": "14-Mar-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 28600,
+    "Unit": "mg/L",
+    "Standard": "41400",
+    "DateObj": "2016-03-14T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40000
+    },
+    "Date": "18-Apr-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 26900,
+    "Unit": "mg/L",
+    "Standard": "40000",
+    "DateObj": "2016-04-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42000
+    },
+    "Date": "16-May-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 20100,
+    "Unit": "mg/L",
+    "Standard": "42000",
+    "DateObj": "2016-05-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41350
+    },
+    "Date": "13-Jun-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 22000,
+    "Unit": "mg/L",
+    "Standard": "41350",
+    "DateObj": "2016-06-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41500
+    },
+    "Date": "21-Jul-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 12760,
+    "Unit": "mg/L",
+    "Standard": "41500",
+    "DateObj": "2016-07-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 37800
+    },
+    "Date": "19-Aug-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 13720,
+    "Unit": "mg/L",
+    "Standard": "37800",
+    "DateObj": "2016-08-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42050
+    },
+    "Date": "19-Sep-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 22650,
+    "Unit": "mg/L",
+    "Standard": "42050",
+    "DateObj": "2016-09-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 43350
+    },
+    "Date": "18-Oct-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17220,
+    "Unit": "mg/L",
+    "Standard": "43350",
+    "DateObj": "2016-10-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39650
+    },
+    "Date": "4-Nov-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 25250,
+    "Unit": "mg/L",
+    "Standard": "39650",
+    "DateObj": "2016-11-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41000
+    },
+    "Date": "19-Dec-16",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17340,
+    "Unit": "mg/L",
+    "Standard": "41000",
+    "DateObj": "2016-12-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42000
+    },
+    "Date": "23-Jan-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 23950,
+    "Unit": "mg/L",
+    "Standard": "42000",
+    "DateObj": "2017-01-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 43400
+    },
+    "Date": "21-Feb-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 19700,
+    "Unit": "mg/L",
+    "Standard": "43400",
+    "DateObj": "2017-02-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 45100
+    },
+    "Date": "31-Mar-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17060,
+    "Unit": "mg/L",
+    "Standard": "45100",
+    "DateObj": "2017-03-31T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42600
+    },
+    "Date": "24-Apr-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 31600,
+    "Unit": "mg/L",
+    "Standard": "42600",
+    "DateObj": "2017-04-24T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41650
+    },
+    "Date": "23-May-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 25600,
+    "Unit": "mg/L",
+    "Standard": "41650",
+    "DateObj": "2017-05-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 43550
+    },
+    "Date": "20-Jun-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 12440,
+    "Unit": "mg/L",
+    "Standard": "43550",
+    "DateObj": "2017-06-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41200
+    },
+    "Date": "18-Jul-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 9900,
+    "Unit": "mg/L",
+    "Standard": "41200",
+    "DateObj": "2017-07-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40600
+    },
+    "Date": "24-Aug-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 24400,
+    "Unit": "mg/L",
+    "Standard": "40600",
+    "DateObj": "2017-08-24T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41060
+    },
+    "Date": "21-Sep-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 16640,
+    "Unit": "mg/L",
+    "Standard": "41060",
+    "DateObj": "2017-09-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39950
+    },
+    "Date": "19-Oct-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 31250,
+    "Unit": "mg/L",
+    "Standard": "39950",
+    "DateObj": "2017-10-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41350
+    },
+    "Date": "23-Nov-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 24200,
+    "Unit": "mg/L",
+    "Standard": "41350",
+    "DateObj": "2017-11-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41050
+    },
+    "Date": "21-Dec-17",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17060,
+    "Unit": "mg/L",
+    "Standard": "41050",
+    "DateObj": "2017-12-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38850
+    },
+    "Date": "30-Jan-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 25050,
+    "Unit": "mg/L",
+    "Standard": "38850",
+    "DateObj": "2018-01-30T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 36750
+    },
+    "Date": "22-Feb-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 23900,
+    "Unit": "mg/L",
+    "Standard": "36750",
+    "DateObj": "2018-02-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39950
+    },
+    "Date": "22-Mar-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 15580,
+    "Unit": "mg/L",
+    "Standard": "39950",
+    "DateObj": "2018-03-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38500
+    },
+    "Date": "20-Apr-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 23300,
+    "Unit": "mg/L",
+    "Standard": "38500",
+    "DateObj": "2018-04-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39950
+    },
+    "Date": "23-May-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 20650,
+    "Unit": "mg/L",
+    "Standard": "39950",
+    "DateObj": "2018-05-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 37250
+    },
+    "Date": "25-Jun-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 24100,
+    "Unit": "mg/L",
+    "Standard": "37250",
+    "DateObj": "2018-06-25T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39800
+    },
+    "Date": "19-Jul-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 21580,
+    "Unit": "mg/L",
+    "Standard": "39800",
+    "DateObj": "2018-07-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40550
+    },
+    "Date": "16-Aug-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17220,
+    "Unit": "mg/L",
+    "Standard": "40550",
+    "DateObj": "2018-08-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40750
+    },
+    "Date": "20-Sep-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 31350,
+    "Unit": "mg/L",
+    "Standard": "40750",
+    "DateObj": "2018-09-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38150
+    },
+    "Date": "18-Oct-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 28300,
+    "Unit": "mg/L",
+    "Standard": "38150",
+    "DateObj": "2018-10-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39200
+    },
+    "Date": "15-Nov-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 20750,
+    "Unit": "mg/L",
+    "Standard": "39200",
+    "DateObj": "2018-11-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40200
+    },
+    "Date": "20-Dec-18",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 15920,
+    "Unit": "mg/L",
+    "Standard": "40200",
+    "DateObj": "2018-12-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38600
+    },
+    "Date": "24-Jan-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 18960,
+    "Unit": "mg/L",
+    "Standard": "38600",
+    "DateObj": "2019-01-24T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38850
+    },
+    "Date": "21-Feb-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 19200,
+    "Unit": "mg/L",
+    "Standard": "38850",
+    "DateObj": "2019-02-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39100
+    },
+    "Date": "21-Mar-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 21400,
+    "Unit": "mg/L",
+    "Standard": "39100",
+    "DateObj": "2019-03-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 37150
+    },
+    "Date": "25-Apr-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 28350,
+    "Unit": "mg/L",
+    "Standard": "37150",
+    "DateObj": "2019-04-25T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41300
+    },
+    "Date": "16-May-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17320,
+    "Unit": "mg/L",
+    "Standard": "41300",
+    "DateObj": "2019-05-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38250
+    },
+    "Date": "20-Jun-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 28700,
+    "Unit": "mg/L",
+    "Standard": "38250",
+    "DateObj": "2019-06-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40000
+    },
+    "Date": "18-Jul-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 23800,
+    "Unit": "mg/L",
+    "Standard": "40000",
+    "DateObj": "2019-07-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41600
+    },
+    "Date": "22-Aug-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 16980,
+    "Unit": "mg/L",
+    "Standard": "41600",
+    "DateObj": "2019-08-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42650
+    },
+    "Date": "19-Sep-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 10960,
+    "Unit": "mg/L",
+    "Standard": "42650",
+    "DateObj": "2019-09-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 43200
+    },
+    "Date": "21-Oct-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17900,
+    "Unit": "mg/L",
+    "Standard": "43200",
+    "DateObj": "2019-10-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41250
+    },
+    "Date": "21-Nov-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 12780,
+    "Unit": "mg/L",
+    "Standard": "41250",
+    "DateObj": "2019-11-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41450
+    },
+    "Date": "19-Dec-19",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 14580,
+    "Unit": "mg/L",
+    "Standard": "41450",
+    "DateObj": "2019-12-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39450
+    },
+    "Date": "23-Jan-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17700,
+    "Unit": "mg/L",
+    "Standard": "39450",
+    "DateObj": "2020-01-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41850
+    },
+    "Date": "20-Feb-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 12580,
+    "Unit": "mg/L",
+    "Standard": "41850",
+    "DateObj": "2020-02-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42650
+    },
+    "Date": "19-Mar-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 24950,
+    "Unit": "mg/L",
+    "Standard": "42650",
+    "DateObj": "2020-03-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42600
+    },
+    "Date": "23-Apr-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 10120,
+    "Unit": "mg/L",
+    "Standard": "42600",
+    "DateObj": "2020-04-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 43050
+    },
+    "Date": "21-May-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 20700,
+    "Unit": "mg/L",
+    "Standard": "43050",
+    "DateObj": "2020-05-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41150
+    },
+    "Date": "18-Jun-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17100,
+    "Unit": "mg/L",
+    "Standard": "41150",
+    "DateObj": "2020-06-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41050
+    },
+    "Date": "23-Jul-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 11600,
+    "Unit": "mg/L",
+    "Standard": "41050",
+    "DateObj": "2020-07-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39000
+    },
+    "Date": "20-Aug-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 7000,
+    "Unit": "mg/L",
+    "Standard": "39000",
+    "DateObj": "2020-08-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40900
+    },
+    "Date": "17-Sep-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 30400,
+    "Unit": "mg/L",
+    "Standard": "40900",
+    "DateObj": "2020-09-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38850
+    },
+    "Date": "26-Oct-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 9660,
+    "Unit": "mg/L",
+    "Standard": "38850",
+    "DateObj": "2020-10-26T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41150
+    },
+    "Date": "26-Nov-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 13700,
+    "Unit": "mg/L",
+    "Standard": "41150",
+    "DateObj": "2020-11-26T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 43800
+    },
+    "Date": "21-Dec-20",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 6680,
+    "Unit": "mg/L",
+    "Standard": "43800",
+    "DateObj": "2020-12-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39650
+    },
+    "Date": "21-Jan-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 13540,
+    "Unit": "mg/L",
+    "Standard": "39650",
+    "DateObj": "2021-01-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39900
+    },
+    "Date": "18-Feb-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 14260,
+    "Unit": "mg/L",
+    "Standard": "39900",
+    "DateObj": "2021-02-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38400
+    },
+    "Date": "18-Mar-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 19550,
+    "Unit": "mg/L",
+    "Standard": "38400",
+    "DateObj": "2021-03-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41950
+    },
+    "Date": "22-Apr-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 14540,
+    "Unit": "mg/L",
+    "Standard": "41950",
+    "DateObj": "2021-04-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40000
+    },
+    "Date": "20-May-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 6120,
+    "Unit": "mg/L",
+    "Standard": "40000",
+    "DateObj": "2021-05-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 35050
+    },
+    "Date": "17-Jun-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 9620,
+    "Unit": "mg/L",
+    "Standard": "35050",
+    "DateObj": "2021-06-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41850
+    },
+    "Date": "22-Jul-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 23250,
+    "Unit": "mg/L",
+    "Standard": "41850",
+    "DateObj": "2021-07-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39600
+    },
+    "Date": "19-Aug-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 8740,
+    "Unit": "mg/L",
+    "Standard": "39600",
+    "DateObj": "2021-08-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 43000
+    },
+    "Date": "23-Sep-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 7720,
+    "Unit": "mg/L",
+    "Standard": "43000",
+    "DateObj": "2021-09-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39900
+    },
+    "Date": "14-Oct-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 6860,
+    "Unit": "mg/L",
+    "Standard": "39900",
+    "DateObj": "2021-10-14T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40300
+    },
+    "Date": "18-Nov-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 13320,
+    "Unit": "mg/L",
+    "Standard": "40300",
+    "DateObj": "2021-11-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 37700
+    },
+    "Date": "23-Dec-21",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 20500,
+    "Unit": "mg/L",
+    "Standard": "37700",
+    "DateObj": "2021-12-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39100
+    },
+    "Date": "20-Jan-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 9560,
+    "Unit": "mg/L",
+    "Standard": "39100",
+    "DateObj": "2022-01-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40300
+    },
+    "Date": "24-Feb-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 16280,
+    "Unit": "mg/L",
+    "Standard": "40300",
+    "DateObj": "2022-02-24T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 34750
+    },
+    "Date": "17-Mar-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17300,
+    "Unit": "mg/L",
+    "Standard": "34750",
+    "DateObj": "2022-03-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 35900
+    },
+    "Date": "21-Apr-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 17940,
+    "Unit": "mg/L",
+    "Standard": "35900",
+    "DateObj": "2022-04-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39050
+    },
+    "Date": "19-May-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 7280,
+    "Unit": "mg/L",
+    "Standard": "39050",
+    "DateObj": "2022-05-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40650
+    },
+    "Date": "16-Jun-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 14820,
+    "Unit": "mg/L",
+    "Standard": "40650",
+    "DateObj": "2022-06-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38700
+    },
+    "Date": "26-Jul-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 10820,
+    "Unit": "mg/L",
+    "Standard": "38700",
+    "DateObj": "2022-07-26T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 36700
+    },
+    "Date": "18-Aug-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 12320,
+    "Unit": "mg/L",
+    "Standard": "36700",
+    "DateObj": "2022-08-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 36600
+    },
+    "Date": "15-Sep-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 20850,
+    "Unit": "mg/L",
+    "Standard": "36600",
+    "DateObj": "2022-09-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 37350
+    },
+    "Date": "26-Oct-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 12180,
+    "Unit": "mg/L",
+    "Standard": "37350",
+    "DateObj": "2022-10-26T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38000
+    },
+    "Date": "18-Nov-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 22150,
+    "Unit": "mg/L",
+    "Standard": "38000",
+    "DateObj": "2022-11-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 36450
+    },
+    "Date": "23-Dec-22",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 14080,
+    "Unit": "mg/L",
+    "Standard": "36450",
+    "DateObj": "2022-12-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 36100
+    },
+    "Date": "19-Jan-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 11920,
+    "Unit": "mg/L",
+    "Standard": "36100",
+    "DateObj": "2023-01-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38800
+    },
+    "Date": "21-Feb-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 8260,
+    "Unit": "mg/L",
+    "Standard": "38800",
+    "DateObj": "2023-02-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38250
+    },
+    "Date": "16-Mar-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 20150,
+    "Unit": "mg/L",
+    "Standard": "38250",
+    "DateObj": "2023-03-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39750
+    },
+    "Date": "17-Apr-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 10100,
+    "Unit": "mg/L",
+    "Standard": "39750",
+    "DateObj": "2023-04-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38900
+    },
+    "Date": "18-May-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 5920,
+    "Unit": "mg/L",
+    "Standard": "38900",
+    "DateObj": "2023-05-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39800
+    },
+    "Date": "15-Jun-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 9700,
+    "Unit": "mg/L",
+    "Standard": "39800",
+    "DateObj": "2023-06-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40300
+    },
+    "Date": "20-Jul-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 9120,
+    "Unit": "mg/L",
+    "Standard": "40300",
+    "DateObj": "2023-07-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39750
+    },
+    "Date": "17-Aug-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 13380,
+    "Unit": "mg/L",
+    "Standard": "39750",
+    "DateObj": "2023-08-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39700
+    },
+    "Date": "21-Sep-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 9660,
+    "Unit": "mg/L",
+    "Standard": "39700",
+    "DateObj": "2023-09-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42800
+    },
+    "Date": "12-Oct-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 16720,
+    "Unit": "mg/L",
+    "Standard": "42800",
+    "DateObj": "2023-10-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 36100
+    },
+    "Date": "13-Nov-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 8040,
+    "Unit": "mg/L",
+    "Standard": "36100",
+    "DateObj": "2023-11-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39550
+    },
+    "Date": "25-Dec-23",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 16320,
+    "Unit": "mg/L",
+    "Standard": "39550",
+    "DateObj": "2023-12-25T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39300
+    },
+    "Date": "18-Jan-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 11040,
+    "Unit": "mg/L",
+    "Standard": "39300",
+    "DateObj": "2024-01-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40300
+    },
+    "Date": "15-Feb-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 6640,
+    "Unit": "mg/L",
+    "Standard": "40300",
+    "DateObj": "2024-02-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40200
+    },
+    "Date": "15-Mar-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 5800,
+    "Unit": "mg/L",
+    "Standard": "40200",
+    "DateObj": "2024-03-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39050
+    },
+    "Date": "11-Apr-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 10600,
+    "Unit": "mg/L",
+    "Standard": "39050",
+    "DateObj": "2024-04-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40550
+    },
+    "Date": "16-May-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 10680,
+    "Unit": "mg/L",
+    "Standard": "40550",
+    "DateObj": "2024-05-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40350
+    },
+    "Date": "18-Jun-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 8660,
+    "Unit": "mg/L",
+    "Standard": "40350",
+    "DateObj": "2024-06-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39700
+    },
+    "Date": "17-Jul-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 8820,
+    "Unit": "mg/L",
+    "Standard": "39700",
+    "DateObj": "2024-07-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39550
+    },
+    "Date": "23-Aug-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 4940,
+    "Unit": "mg/L",
+    "Standard": "39550",
+    "DateObj": "2024-08-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 31800
+    },
+    "Date": "16-Sep-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 6400,
+    "Unit": "mg/L",
+    "Standard": "31800",
+    "DateObj": "2024-09-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 36800
+    },
+    "Date": "21-Oct-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 5780,
+    "Unit": "mg/L",
+    "Standard": "36800",
+    "DateObj": "2024-10-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 34200
+    },
+    "Date": "14-Nov-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 7720,
+    "Unit": "mg/L",
+    "Standard": "34200",
+    "DateObj": "2024-11-14T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38200
+    },
+    "Date": "19-Dec-24",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 12800,
+    "Unit": "mg/L",
+    "Standard": "38200",
+    "DateObj": "2024-12-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38600
+    },
+    "Date": "20-Jan-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 24050,
+    "Unit": "mg/L",
+    "Standard": "38600",
+    "DateObj": "2025-01-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39400
+    },
+    "Date": "17-Feb-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 12400,
+    "Unit": "mg/L",
+    "Standard": "39400",
+    "DateObj": "2025-02-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41300
+    },
+    "Date": "21-Mar-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 8460,
+    "Unit": "mg/L",
+    "Standard": "41300",
+    "DateObj": "2025-03-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41650
+    },
+    "Date": "21-Apr-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 9160,
+    "Unit": "mg/L",
+    "Standard": "41650",
+    "DateObj": "2025-04-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39150
+    },
+    "Date": "19-May-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 8140,
+    "Unit": "mg/L",
+    "Standard": "39150",
+    "DateObj": "2025-05-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39600
+    },
+    "Date": "20-Jun-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 7420,
+    "Unit": "mg/L",
+    "Standard": "39600",
+    "DateObj": "2025-06-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40100
+    },
+    "Date": "21-Jul-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 26100,
+    "Unit": "mg/L",
+    "Standard": "40100",
+    "DateObj": "2025-07-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41050
+    },
+    "Date": "22-Aug-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 7880,
+    "Unit": "mg/L",
+    "Standard": "41050",
+    "DateObj": "2025-08-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40600
+    },
+    "Date": "22-Sep-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 13700,
+    "Unit": "mg/L",
+    "Standard": "40600",
+    "DateObj": "2025-09-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38450
+    },
+    "Date": "15-Oct-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 22650,
+    "Unit": "mg/L",
+    "Standard": "38450",
+    "DateObj": "2025-10-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 37400
+    },
+    "Date": "21-Nov-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 24300,
+    "Unit": "mg/L",
+    "Standard": "37400",
+    "DateObj": "2025-11-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39000
+    },
+    "Date": "15-Dec-25",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 11240,
+    "Unit": "mg/L",
+    "Standard": "39000",
+    "DateObj": "2025-12-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42000
+    },
+    "Date": "15-Jan-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 10120,
+    "Unit": "mg/L",
+    "Standard": "42000",
+    "DateObj": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41650
+    },
+    "Date": "16-Feb-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 14240,
+    "Unit": "mg/L",
+    "Standard": "41650",
+    "DateObj": "2026-02-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 35750
+    },
+    "Date": "16-Mar-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 6700,
+    "Unit": "mg/L",
+    "Standard": "35750",
+    "DateObj": "2026-03-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38450
+    },
+    "Date": "17-Apr-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 10040,
+    "Unit": "mg/L",
+    "Standard": "38450",
+    "DateObj": "2026-04-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {},
+    "Date": "7-Jan-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 1820,
+    "Unit": "mg/L",
+    "Standard": "",
+    "DateObj": "2025-01-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39800
+    },
+    "Date": "6-Feb-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 1990,
+    "Unit": "mg/L",
+    "Standard": "39800",
+    "DateObj": "2025-02-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41650
+    },
+    "Date": "12-Mar-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 9320,
+    "Unit": "mg/L",
+    "Standard": "41650",
+    "DateObj": "2025-03-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41500
+    },
+    "Date": "8-Apr-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 3160,
+    "Unit": "mg/L",
+    "Standard": "41500",
+    "DateObj": "2025-04-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39850
+    },
+    "Date": "23-May-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 1760,
+    "Unit": "mg/L",
+    "Standard": "39850",
+    "DateObj": "2025-05-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38600
+    },
+    "Date": "19-Jun-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 4320,
+    "Unit": "mg/L",
+    "Standard": "38600",
+    "DateObj": "2025-06-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 42100
+    },
+    "Date": "24-Jul-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 9880,
+    "Unit": "mg/L",
+    "Standard": "42100",
+    "DateObj": "2025-07-24T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41250
+    },
+    "Date": "27-Aug-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 1440,
+    "Unit": "mg/L",
+    "Standard": "41250",
+    "DateObj": "2025-08-27T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39300
+    },
+    "Date": "23-Sep-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 4940,
+    "Unit": "mg/L",
+    "Standard": "39300",
+    "DateObj": "2025-09-23T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38600
+    },
+    "Date": "21-Oct-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 3100,
+    "Unit": "mg/L",
+    "Standard": "38600",
+    "DateObj": "2025-10-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 37650
+    },
+    "Date": "20-Nov-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 14440,
+    "Unit": "mg/L",
+    "Standard": "37650",
+    "DateObj": "2025-11-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39050
+    },
+    "Date": "25-Dec-25",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 660,
+    "Unit": "mg/L",
+    "Standard": "39050",
+    "DateObj": "2025-12-25T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40450
+    },
+    "Date": "22-Jan-26",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 700,
+    "Unit": "mg/L",
+    "Standard": "40450",
+    "DateObj": "2026-01-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 38750
+    },
+    "Date": "19-Feb-26",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 720,
+    "Unit": "mg/L",
+    "Standard": "38750",
+    "DateObj": "2026-02-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40500
+    },
+    "Date": "19-Mar-26",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 1380,
+    "Unit": "mg/L",
+    "Standard": "40500",
+    "DateObj": "2026-03-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 41350
+    },
+    "Date": "21-Apr-26",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 910,
+    "Unit": "mg/L",
+    "Standard": "41350",
+    "DateObj": "2026-04-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Nov-23",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 400,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-11-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "22-Nov-23",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 484,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-11-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6-Dec-23",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 296,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-12-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-Dec-23",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 344,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2023-12-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-Jan-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 364,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-01-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-Jan-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 436,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-01-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Feb-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 564,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-02-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-Feb-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 508,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-02-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Mar-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 316,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-03-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-Mar-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 476,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-03-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "5-Apr-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 488,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-04-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-Apr-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 520,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-04-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-May-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 448,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-05-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-May-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 544,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-05-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-Jun-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 624,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-06-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-Jun-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 710,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-06-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "11-Jul-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 524,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-07-11T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-Jul-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 520,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-07-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Aug-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 532,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-08-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-Aug-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 524,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-08-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "9-Oct-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-10-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-Oct-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 468,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-10-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "9-Oct-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 500,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-10-09T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-Oct-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 572,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-10-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "5-Nov-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 532,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-11-05T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-Nov-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 560,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-11-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-Dec-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 532,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-12-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-Dec-24",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 548,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2024-12-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "7-Jan-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 544,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-01-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-Jan-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 648,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-01-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6-Feb-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 528,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-02-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "17-Feb-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 536,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-02-17T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-Mar-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 356,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-03-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-Mar-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 432,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-03-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Apr-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 516,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-04-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-Apr-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 512,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-04-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "13-May-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 196,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-05-13T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "19-May-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 456,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-05-19T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "12-Jun-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 424,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-06-12T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "20-Jun-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 564,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-06-20T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Jul-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 588,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-07-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "21-Jul-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 632,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-07-21T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "7-Aug-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 516,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-08-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "22-Aug-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 496,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-08-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-Sep-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 440,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-09-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "22-Sep-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 472,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-09-22T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-Oct-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 436,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-10-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-Oct-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 664,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-10-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-Nov-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 476,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-11-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "4-Dec-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 476,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-12-04T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-Dec-25",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 496,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2025-12-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "7-Jan-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 448,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-01-07T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-Jan-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 428,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-01-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "6-Feb-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 496,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-02-06T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-Feb-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 480,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-02-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-Mar-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 464,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-03-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "16-Mar-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 524,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-03-16T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "8-Apr-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 524,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-04-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "18-Apr-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 448,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-04-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-May-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 500,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-May-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 472,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-05-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40800
+    },
+    "Date": "15-May-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 35800,
+    "Unit": "mg/L",
+    "Standard": "40800",
+    "DateObj": "2026-05-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39050
+    },
+    "Date": "18-May-26",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 660,
+    "Unit": "mg/L",
+    "Standard": "39050",
+    "DateObj": "2026-05-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "08-May-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 432,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-May-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 352,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-05-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-Jun-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 408,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-06-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-Jun-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP2)",
+    "Parameter": "TDS",
+    "Result": 556,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-06-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 40800
+    },
+    "Date": "10-Jun-26",
+    "Location": "MTP2",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (PU-5008)",
+    "Parameter": "TDS",
+    "Result": 12160,
+    "Unit": "mg/L",
+    "Standard": "40800",
+    "DateObj": "2026-06-15T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 39050
+    },
+    "Date": "18-Jun-26",
+    "Location": "MTP3",
+    "Type": "Wastewater",
+    "Samping Point": "Final Check Pit (MTP3)",
+    "Parameter": "TDS",
+    "Result": 11900,
+    "Unit": "mg/L",
+    "Standard": "39050",
+    "DateObj": "2026-06-18T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "10-Jun-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 388,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-06-10T00:00:00.000Z"
+  },
+  {
+    "FileSource": "TDS",
+    "Standards": {
+      "Standard": 3000
+    },
+    "Date": "15-Jun-26",
+    "Location": "MTP4",
+    "Type": "Wastewater",
+    "Samping Point": "EIE-WHA (MTP4)",
+    "Parameter": "TDS",
+    "Result": 372,
+    "Unit": "mg/L",
+    "Standard": "3000",
+    "DateObj": "2026-06-15T00:00:00.000Z"
+  }
+]

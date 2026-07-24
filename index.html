@@ -1,0 +1,1292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Track Dashboard</title>
+    
+    <!-- Modern Clean Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-adapter-date-fns/dist/chartjs-adapter-date-fns.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/hammerjs@2.0.8"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-zoom@2.0.1/dist/chartjs-plugin-zoom.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-annotation@2.1.2"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+
+    <!-- Leaflet Maps -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- html2canvas for Exporting Images -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+
+    <!-- Flatpickr for Date Selection -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+    <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/plugins/monthSelect/index.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/plugins/monthSelect/style.css">
+
+</head>
+<body>
+    <script>
+        window.addEventListener('error', function(e) {
+            const errDiv = document.createElement('div');
+            errDiv.style.position = 'fixed';
+            errDiv.style.top = '0';
+            errDiv.style.left = '0';
+            errDiv.style.width = '100%';
+            errDiv.style.background = 'red';
+            errDiv.style.color = 'white';
+            errDiv.style.zIndex = '999999';
+            errDiv.style.padding = '20px';
+            errDiv.style.fontSize = '16px';
+            errDiv.style.fontFamily = 'monospace';
+            errDiv.innerText = 'JS ERROR: ' + e.message + ' at line ' + e.lineno + ' (' + (e.filename ? e.filename.split('/').pop() : '') + ')';
+            document.body.appendChild(errDiv);
+        });
+    </script>
+    <div class="app-container" id="dashboardContainer" style="display: none;">
+        
+        <!-- Sidebar Navigation & Filters -->
+        <aside class="sidebar">
+            <div class="logo" style="display: flex; align-items: center; justify-content: space-between; width: 100%;">
+                <div style="display: flex; align-items: center;">
+                    <img src="assets/AGC-logo.jpg" alt="AGC Logo" style="height: 45px; object-fit: contain; margin-bottom: 5px;">
+                    <h2 style="margin-left: 10px; white-space: nowrap;">Envi<span class="text-accent">Track</span></h2>
+                </div>
+                <button id="sidebarToggleBtn" style="background: none; border: none; color: var(--text-main); font-size: 1.5rem; cursor: pointer; padding: 5px; display: flex;"><i class="ph ph-list"></i></button>
+            </div>
+
+            <!-- Main Navigation -->
+            <div class="sidebar-section">
+                <h3 class="section-title"><i class="ph ph-squares-four"></i> Main Menu</h3>
+                <nav class="main-nav">
+                    <a href="#" class="nav-item active" data-target="page-hub"><i class="ph ph-house"></i> <span data-i18n="nav_dashboard">Hub Summary</span></a>
+                    <a href="#" class="nav-item" data-target="page-kpi"><i class="ph ph-chart-line-up"></i> <span data-i18n="nav_monthly_kpi">Environmental KPI</span></a>
+                    <a href="#" class="nav-item" data-target="page-monthly-kpi"><i class="ph ph-calendar-star"></i> <span data-i18n="nav_monthly_kpi">Env Monthly KPI</span></a>
+                    <a href="#" class="nav-item" data-target="page-dashboard"><i class="ph ph-chart-bar"></i> <span data-i18n="nav_dashboard">Env Dashboard</span></a>
+                    <a href="#" class="nav-item" data-target="page-complaints"><i class="ph ph-warning-circle"></i> Incident Tracker</a>
+                    <a href="#" class="nav-item" data-target="page-eia"><i class="ph ph-file-text"></i> EIA Reports</a>
+                    <a href="#" class="nav-item" data-target="page-reports"><i class="ph ph-clipboard-text"></i> Other Reports</a>
+                    <a href="#" class="nav-item" data-target="page-guideline"><i class="ph ph-book-open"></i> Env Guideline</a>
+                    <a href="#" class="nav-item" data-target="page-calendar"><i class="ph ph-calendar-check"></i> <span data-i18n="nav_calendar">Compliance Calendar</span></a>
+                    <a href="#" class="nav-item" data-target="page-standards"><i class="ph ph-scales"></i> <span data-i18n="nav_standards">Legal & Standard Limits</span></a>
+                    <a href="#" class="nav-item" data-target="page-waste"><i class="ph ph-trash"></i> <span data-i18n="nav_waste">Waste Management</span></a>
+                </nav>
+            </div>
+
+            <div class="sidebar-section" id="dashboardMapSidebar" style="display: none;">
+
+                <div class="smart-map-container" style="display: flex; flex-direction: column;">
+                    <h3 class="section-title"><i class="ph ph-map-trifold"></i> Geospatial View</h3>
+                    <div class="map-visual" id="interactiveMap" style="height: 180px; z-index: 1; margin-bottom: 10px;"></div>
+                </div>
+            </div>
+
+            <div class="sidebar-footer" style="display: flex; justify-content: center; align-items: center; padding: 15px; gap: 10px;">
+                <button id="langToggleBtn" class="lang-toggle">EN</button>
+                <button id="globalLogoutBtn" title="Logout" style="display: flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-card); color: var(--accent-red); cursor: pointer; transition: all 0.2s ease;" onmouseover="this.style.borderColor='var(--accent-red)'; this.style.background='rgba(239,68,68,0.05)';" onmouseout="this.style.borderColor='var(--border-color)'; this.style.background='var(--bg-card)';">
+                    <i class="ph ph-sign-out" style="font-size: 1.2rem;"></i>
+                </button>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- PAGE: HUB SUMMARY -->
+            <div id="page-hub" class="spa-page active">
+                <div class="global-controls">
+                    <div class="command-hint" id="cmdHint" title="Click to open Search">
+                        <i class="ph ph-magnifying-glass"></i> Search
+                    </div>
+                    <button class="theme-toggle" id="settingsBtn" title="Admin: Export Feedbacks" style="margin-right: 10px;">
+                        <i class="ph ph-gear"></i>
+                    </button>
+                    <button class="theme-toggle" id="themeToggleBtn" title="Toggle Theme">
+                        <i class="ph ph-moon" id="themeIcon"></i>
+                    </button>
+                </div>
+                <header class="topbar">
+                    <div class="header-titles">
+                        <h1 id="greetingTitle">Good Morning, Lovely Person</h1>
+                        <p class="subtitle">Centralized portal for all environmental performance tracking</p>
+                    </div>
+                </header>
+
+                <!-- Real-time AQI Banner -->
+                <div class="card soft-shadow" style="margin-bottom: 30px; padding: 20px; display: flex; align-items: center; justify-content: space-between; background: linear-gradient(135deg, rgba(16,185,129,0.1), rgba(16,185,129,0.02)); border: 1px solid rgba(16,185,129,0.2); transition: all 0.3s ease;" id="aqiBannerContainer">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div id="aqiIcon" style="width: 50px; height: 50px; border-radius: 50%; background: var(--accent-green); color: white; display: flex; align-items: center; justify-content: center; font-size: 1.5rem; font-weight: bold; box-shadow: 0 4px 10px rgba(16,185,129,0.3);">
+                            <i class="ph ph-wind"></i>
+                        </div>
+                        <div>
+                            <h3 style="margin: 0; color: var(--text-main); font-size: 1.1rem; display: flex; align-items: center; gap: 8px;">
+                                Real-Time Air Quality (Rayong)
+                                <span style="font-size: 0.75rem; padding: 2px 8px; background: rgba(0,0,0,0.05); border-radius: 10px; color: var(--text-muted); font-weight: 500;">Live</span>
+                            </h3>
+                            <p style="margin: 5px 0 0 0; color: var(--text-muted); font-size: 0.9rem;" id="aqiStatusText">Fetching data...</p>
+                        </div>
+                    </div>
+                    
+                    <div style="display: flex; gap: 30px; text-align: center;">
+                        <div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; font-weight: 600;">US AQI</div>
+                            <div style="font-size: 1.5rem; font-weight: bold; color: var(--text-main);" id="aqiValue">--</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; font-weight: 600;">PM2.5</div>
+                            <div style="font-size: 1.5rem; font-weight: bold; color: var(--text-main);" id="pm25Value">--</div>
+                        </div>
+                        <div>
+                            <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; font-weight: 600;">PM10</div>
+                            <div style="font-size: 1.5rem; font-weight: bold; color: var(--text-main);" id="pm10Value">--</div>
+                        </div>
+                        <div style="border-left: 1px solid rgba(0,0,0,0.1); padding-left: 30px;">
+                            <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; font-weight: 600;">Wind <i class="ph ph-wind"></i></div>
+                            <div style="font-size: 1.5rem; font-weight: bold; color: var(--text-main); display: flex; align-items: center; justify-content: center; gap: 5px;" id="windValue">--</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hub-grid">
+                    <div class="hub-card stagger-item" style="animation-delay: 0.1s;" data-target="page-kpi">
+                        <i class="ph-fill ph-chart-line-up" style="color: #eab308;"></i>
+                        <h3>Environmental KPI</h3>
+                        <p>Monitor environmental performance indicators and monthly achievement.</p>
+                    </div>
+                    <div class="hub-card stagger-item" style="animation-delay: 0.15s;" data-target="page-monthly-kpi">
+                        <i class="ph-fill ph-calendar-star" style="color: #f97316;"></i>
+                        <h3>Environmental Monthly KPI</h3>
+                        <p>Track month-over-month performance and analytical trends.</p>
+                    </div>
+                    <div class="hub-card stagger-item" style="animation-delay: 0.2s;" data-target="page-dashboard">
+                        <i class="ph-fill ph-chart-line-up" style="color: var(--accent-blue);"></i>
+                        <h3>Environmental Dashboard</h3>
+                        <p>Real-time monitoring, AI forecasting, and map views.</p>
+                    </div>
+                    <div class="hub-card stagger-item" style="animation-delay: 0.3s;" data-target="page-complaints">
+                        <i class="ph-fill ph-warning-circle" style="color: var(--accent-red);"></i>
+                        <h3>Incident & Complaints</h3>
+                        <p>Track environmental complaints and resolution progress.</p>
+                    </div>
+                    <div class="hub-card stagger-item" style="animation-delay: 0.4s;" data-target="page-eia">
+                        <i class="ph-fill ph-file-pdf" style="color: var(--accent-purple);"></i>
+                        <h3>EIA & Monitoring Reports</h3>
+                        <p>Digital repository for all official EIA documents.</p>
+                    </div>
+                    <div class="hub-card stagger-item" style="animation-delay: 0.45s;" data-target="page-reports">
+                        <i class="ph-fill ph-clipboard-text" style="color: var(--accent-green);"></i>
+                        <h3>Other Measurement Reports</h3>
+                        <p>Water, air, and soil external lab results.</p>
+                    </div>
+                    <div class="hub-card stagger-item" style="animation-delay: 0.5s;" data-target="page-guideline">
+                        <i class="ph-fill ph-book-open" style="color: var(--accent-orange);"></i>
+                        <h3>Environmental Management Guideline</h3>
+                        <p>Corporate guidelines and standard operating procedures.</p>
+                    </div>
+                    <div class="hub-card stagger-item" style="animation-delay: 0.55s;" data-target="page-calendar">
+                        <i class="ph-fill ph-calendar-check" style="color: var(--accent-teal);"></i>
+                        <h3>Compliance Calendar</h3>
+                        <p>Track monitoring schedules, reporting deadlines, and regulatory due dates.</p>
+                    </div>
+                    <div class="hub-card stagger-item" style="animation-delay: 0.58s;" data-target="page-standards">
+                        <i class="ph-fill ph-scales" style="color: var(--accent-blue);"></i>
+                        <h3>Legal & Standard Limits</h3>
+                        <p>Centralized reference for legal limits, internal standards, and monitoring criteria.</p>
+                    </div>
+                    <div class="hub-card stagger-item" style="animation-delay: 0.59s;" data-target="page-waste">
+                        <i class="ph-fill ph-trash" style="color: var(--accent-green);"></i>
+                        <h3>Waste Management</h3>
+                        <p>Track waste generation, disposal status, manifests, and recycling performance.</p>
+                    </div>
+                    <div class="hub-card stagger-item" id="reportIssueBtn" style="animation-delay: 0.6s; cursor: pointer; background: rgba(227, 0, 15, 0.05); border: 1px solid rgba(227, 0, 15, 0.2);">
+                        <i class="ph-fill ph-envelope-simple" style="color: #e3000f;"></i>
+                        <h3 style="color: #e3000f;">Report Environmental Issue</h3>
+                        <p>Report an environmental issue or provide suggestions directly to the team.</p>
+                    </div>
+                    <div class="hub-card stagger-item" id="feedbackBtn" style="animation-delay: 0.7s; cursor: pointer; background: rgba(168, 85, 247, 0.05); border: 1px solid rgba(168, 85, 247, 0.2);">
+                        <i class="ph-fill ph-chat-teardrop-text" style="color: #a855f7;"></i>
+                        <h3 style="color: #a855f7;">System Feedback</h3>
+                        <p>Provide feedback, feature requests, or report technical issues regarding the Dashboard.</p>
+                    </div>
+                </div>
+                
+                <div style="text-align: right; margin-top: 40px; padding-bottom: 20px; font-size: 0.85rem; color: var(--text-muted); opacity: 0.7;">
+                    Developed by Jennarong N. | EHS2 Department
+                </div>
+            </div>
+
+            <!-- PAGE: MOCKUP COMPLAINTS -->
+            <div id="page-complaints" class="spa-page" style="display: none;">
+                <header class="topbar">
+                    <div class="header-titles">
+                        <h1>Incident & Complaints Tracker</h1>
+                        <p class="subtitle">Manage and resolve environmental issues</p>
+                    </div>
+                </header>
+                <div class="mockup-container">
+                    <div class="card soft-shadow" style="padding: 20px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                            <h3 style="margin: 0;">Recent Complaints</h3>
+                        </div>
+                        <table class="premium-table">
+                            <thead>
+                                <tr>
+                                    <th>ID</th><th>Date</th><th>Topic</th><th>Status</th><th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="incidentTableBody">
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE: MOCKUP EIA -->
+            <div id="page-eia" class="spa-page" style="display: none;">
+                <header class="topbar">
+                    <div class="header-titles">
+                        <h1>EIA & Monitoring Reports</h1>
+                        <p class="subtitle">Document repository</p>
+                    </div>
+                </header>
+                <div class="hub-grid" id="eiaGrid">
+                </div>
+            </div>
+
+            <!-- PAGE: MOCKUP REPORTS -->
+            <div id="page-reports" class="spa-page" style="display: none;">
+                <header class="topbar">
+                    <div class="header-titles">
+                        <h1>Other Measurement Reports</h1>
+                        <p class="subtitle">External Lab Results & Custom Reports</p>
+                    </div>
+                </header>
+                <div id="labReportsContainer">
+                    <!-- Dynamic lab reports will be rendered here -->
+                </div>
+            </div>
+
+            <!-- PAGE: MOCKUP GUIDELINES -->
+            <div id="page-guideline" class="spa-page" style="display: none;">
+                <header class="topbar">
+                    <div class="header-titles">
+                        <h1>Environmental Management Guideline</h1>
+                        <p class="subtitle">Corporate policies and standard operating procedures</p>
+                    </div>
+                </header>
+                <div id="guidelineContainer" class="hub-grid">
+                    <!-- Guidelines will be loaded here dynamically from guideline_data.json -->
+                </div>
+            </div>
+
+            <!-- PAGE: COMPLIANCE CALENDAR (MOCKUP) -->
+            <div id="page-calendar" class="spa-page" style="display: none;">
+                <header class="topbar">
+                    <div class="header-titles" style="display: flex; justify-content: space-between; align-items: center; width: 100%;">
+                        <div>
+                            <h1>Compliance Calendar</h1>
+                            <p class="subtitle">Track monitoring schedules, reporting deadlines, and regulatory due dates</p>
+                        </div>
+                        <button class="btn-primary" id="exportCalendarBtn" style="display: flex; align-items: center; gap: 8px;">
+                            <i class="ph ph-download-simple"></i> Export Image
+                        </button>
+                    </div>
+                </header>
+                <div class="calendar-container">
+                    <div class="calendar-header">
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <button class="btn-secondary" id="todayBtn" style="padding: 6px 16px;">Today</button>
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                <button class="btn-icon" id="prevMonthBtn"><i class="ph ph-caret-left"></i></button>
+                                <button class="btn-icon" id="nextMonthBtn"><i class="ph ph-caret-right"></i></button>
+                            </div>
+                            <h2 id="calendarMonthYear" style="margin-left: 10px;">June 2026</h2>
+                        </div>
+                        <div class="calendar-legend" style="display: flex; gap: 15px; font-size: 0.85rem; color: var(--text-muted);">
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                <span style="display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--accent-green);"></span>
+                                Done
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                <span style="display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--accent-orange);"></span>
+                                Pending / In Progress
+                            </div>
+                            <div style="display: flex; align-items: center; gap: 5px;">
+                                <span style="display: inline-block; width: 12px; height: 12px; border-radius: 3px; background: var(--accent-red);"></span>
+                                Overdue
+                            </div>
+                        </div>
+                    </div>
+                    <div class="calendar-grid">
+                        <div class="calendar-day-header">Sun</div>
+                        <div class="calendar-day-header">Mon</div>
+                        <div class="calendar-day-header">Tue</div>
+                        <div class="calendar-day-header">Wed</div>
+                        <div class="calendar-day-header">Thu</div>
+                        <div class="calendar-day-header">Fri</div>
+                        <div class="calendar-day-header">Sat</div>
+                        <div id="calendarDays" style="display: contents;"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE: LEGAL & STANDARD LIMITS (MOCKUP) -->
+            <div id="page-standards" class="spa-page" style="display: none;">
+                <header class="topbar">
+                    <div class="header-titles">
+                        <h1>Legal & Standard Limits</h1>
+                        <p class="subtitle">อ้างอิงมาตรฐานสิ่งแวดล้อมตามกฎหมาย (กรมควบคุมมลพิษ) และนิคมฯ ดับบลิวเอชเอ ตะวันออก (มาบตาพุด)</p>
+                    </div>
+                </header>
+                <div class="standards-dashboard" style="padding: 20px;">
+                    <!-- Category Tabs -->
+                    <div class="kpi-tabs-container" style="margin-bottom: 20px; overflow-x: auto; padding-bottom: 5px;">
+                        <div class="kpi-tabs" id="stdCategoryTabs" style="display: flex; gap: 10px; min-width: max-content;">
+                            <button class="kpi-tab active" data-std-tab="std-water"><i class="ph ph-drop"></i> Wastewater</button>
+                            <button class="kpi-tab" data-std-tab="std-air"><i class="ph ph-wind"></i> Air Emission</button>
+                            <button class="kpi-tab" data-std-tab="std-groundwater"><i class="ph ph-waves"></i> Groundwater</button>
+                            <button class="kpi-tab" data-std-tab="std-soil"><i class="ph ph-mountains"></i> Soil Quality</button>
+                            <button class="kpi-tab" data-std-tab="std-eia"><i class="ph ph-certificate"></i> WHA EIA Limits</button>
+                        </div>
+                    </div>
+
+                    <!-- Filter / Search -->
+                    <div style="margin-bottom: 20px; max-width: 400px; position: relative;">
+                        <i class="ph ph-magnifying-glass" style="position: absolute; left: 15px; top: 12px; color: var(--text-muted); font-size: 1.2rem;"></i>
+                        <input type="text" id="stdSearchInput" placeholder="ค้นหาพารามิเตอร์ (เช่น BOD, pH, Lead)..." style="width: 100%; padding: 10px 10px 10px 40px; border-radius: 8px; border: 1px solid var(--border-color); background: var(--bg-color); color: var(--text-main); outline: none;">
+                    </div>
+
+                    <div class="card soft-shadow" style="padding: 0; overflow: hidden; background: var(--bg-card);">
+                        <!-- Water Tab -->
+                        <div id="std-water" class="std-content-tab" style="display: block;">
+                            <div class="card-header" style="padding: 20px; border-bottom: 1px solid var(--border-color); background: var(--bg-color); display: flex; align-items: center; gap: 10px;">
+                                <i class="ph-fill ph-drop" style="color: #3498db; font-size: 1.5rem;"></i>
+                                <div>
+                                    <h3 style="margin: 0; color: var(--text-main);">Wastewater Standards</h3>
+                                    <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: var(--text-muted);">คุณภาพน้ำทิ้งระบายลงสู่ระบบบำบัดส่วนกลางของนิคมฯ WHA</p>
+                                </div>
+                            </div>
+                            <div style="overflow-x: auto;">
+                                <table class="premium-table std-table" style="width: 100%; border-collapse: collapse;">
+                                    <thead>
+                                        <tr>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Parameter</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Unit</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Legal Limit (ทั่วไป)</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">WHA Limit (เข้าบำบัดส่วนกลาง)</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Reference / Source</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">pH</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">-</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">5.5 - 9.0</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">5.5 - 9.0</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">IEAT Notification</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Biochemical Oxygen Demand (BOD)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/L</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">≤ 20</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 500</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">IEAT (Pre-treatment)</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Chemical Oxygen Demand (COD)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/L</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">≤ 120</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 750</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">IEAT (Pre-treatment)</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Total Suspended Solids (TSS)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/L</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">≤ 50</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 200</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">IEAT (Pre-treatment)</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Total Dissolved Solids (TDS)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/L</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">≤ 3,000</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 3,000</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">IEAT Notification</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Oil & Grease</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/L</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">≤ 5</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 10</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">IEAT (Pre-treatment)</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Heavy Metals (e.g. Lead, Zinc)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/L</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Varies</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(241,196,15,0.1); color: #f39c12;">Strict limits apply</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">IEAT Annex</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Air Tab -->
+                        <div id="std-air" class="std-content-tab" style="display: none;">
+                            <div class="card-header" style="padding: 20px; border-bottom: 1px solid var(--border-color); background: var(--bg-color); display: flex; align-items: center; gap: 10px;">
+                                <i class="ph-fill ph-wind" style="color: #9b59b6; font-size: 1.5rem;"></i>
+                                <div>
+                                    <h3 style="margin: 0; color: var(--text-main);">Air Emission Standards</h3>
+                                    <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: var(--text-muted);">มาตรฐานคุณภาพอากาศที่ปล่อยออกจากปล่อง (Stationary Source)</p>
+                                </div>
+                            </div>
+                            <div style="overflow-x: auto;">
+                                <table class="premium-table std-table" style="width: 100%; border-collapse: collapse;">
+                                    <thead>
+                                        <tr>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Parameter</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Unit</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Legal Limit</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Reference / Source</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Total Suspended Particulate (TSP)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/m³</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 320</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">MOI Notification</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Sulfur Dioxide (SO2) - Gas Fuel</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">ppm</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 60</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">MOI Notification</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Oxides of Nitrogen (NOx)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">ppm</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 200</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">MOI Notification</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Carbon Monoxide (CO)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">ppm</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 1,000</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">MOI Notification</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Hydrogen Chloride (HCl)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/m³</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 200</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">MOI Notification</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Groundwater Tab -->
+                        <div id="std-groundwater" class="std-content-tab" style="display: none;">
+                            <div class="card-header" style="padding: 20px; border-bottom: 1px solid var(--border-color); background: var(--bg-color); display: flex; align-items: center; gap: 10px;">
+                                <i class="ph-fill ph-waves" style="color: #1abc9c; font-size: 1.5rem;"></i>
+                                <div>
+                                    <h3 style="margin: 0; color: var(--text-main);">Groundwater Standards</h3>
+                                    <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: var(--text-muted);">มาตรฐานคุณภาพน้ำบาดาลเพื่อการบริโภคอุปโภค (และสิ่งเจือปน)</p>
+                                </div>
+                            </div>
+                            <div style="overflow-x: auto;">
+                                <table class="premium-table std-table" style="width: 100%; border-collapse: collapse;">
+                                    <thead>
+                                        <tr>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Parameter</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Unit</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Legal Limit (NEB)</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Reference / Source</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">pH</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">-</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">6.5 - 9.2</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.20 B.E. 2543</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Arsenic (As)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/L</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 0.01</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.20 B.E. 2543</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Lead (Pb)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/L</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 0.01</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.20 B.E. 2543</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Mercury (Hg)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/L</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 0.001</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.20 B.E. 2543</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Benzene</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/L</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 0.005</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.20 B.E. 2543</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Vinyl Chloride</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/L</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 0.002</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.20 B.E. 2543</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Soil Tab -->
+                        <div id="std-soil" class="std-content-tab" style="display: none;">
+                            <div class="card-header" style="padding: 20px; border-bottom: 1px solid var(--border-color); background: var(--bg-color); display: flex; align-items: center; gap: 10px;">
+                                <i class="ph-fill ph-mountains" style="color: #e67e22; font-size: 1.5rem;"></i>
+                                <div>
+                                    <h3 style="margin: 0; color: var(--text-main);">Soil Quality Standards</h3>
+                                    <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: var(--text-muted);">มาตรฐานคุณภาพดินที่ใช้ประโยชน์อื่น (นอกเหนือจากเกษตรกรรม)</p>
+                                </div>
+                            </div>
+                            <div style="overflow-x: auto;">
+                                <table class="premium-table std-table" style="width: 100%; border-collapse: collapse;">
+                                    <thead>
+                                        <tr>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Parameter</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Unit</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Legal Limit (Industrial Soil)</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Reference / Source</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Arsenic (As)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/kg</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 27</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.25 B.E. 2547</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Cadmium (Cd)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/kg</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 37</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.25 B.E. 2547</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Lead (Pb)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/kg</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 400</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.25 B.E. 2547</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Manganese (Mn)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/kg</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 1,800</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.25 B.E. 2547</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Benzene</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/kg</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 6.5</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.25 B.E. 2547</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Vinyl Chloride</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">mg/kg</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);"><span class="badge" style="background: rgba(46,204,113,0.1); color: #2ecc71;">≤ 1.5</span></td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">NEB No.25 B.E. 2547</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- EIA Tab -->
+                        <div id="std-eia" class="std-content-tab" style="display: none;">
+                            <div class="card-header" style="padding: 20px; border-bottom: 1px solid var(--border-color); background: var(--bg-color); display: flex; align-items: center; gap: 10px;">
+                                <i class="ph-fill ph-certificate" style="color: #e74c3c; font-size: 1.5rem;"></i>
+                                <div>
+                                    <h3 style="margin: 0; color: var(--text-main);">WHA EIE & EIA Specifics</h3>
+                                    <p style="margin: 5px 0 0 0; font-size: 0.85rem; color: var(--text-muted);">ข้อกำหนดเพิ่มเติมตามรายงาน EIA สำหรับโรงงานในพื้นที่มาบตาพุด</p>
+                                </div>
+                            </div>
+                            <div style="padding: 20px;">
+                                <div class="alert alert-warning" style="background: rgba(241,196,15,0.1); border-left: 4px solid #f1c40f; padding: 15px; border-radius: 4px; margin-bottom: 20px;">
+                                    <h4 style="margin: 0 0 10px 0; color: #f39c12; display: flex; align-items: center; gap: 5px;"><i class="ph ph-warning-circle"></i> ประกาศพื้นที่ควบคุมมลพิษ (Pollution Control Zone)</h4>
+                                    <p style="margin: 0; font-size: 0.9rem; color: var(--text-main); line-height: 1.5;">พื้นที่มาบตาพุดถูกจัดตั้งเป็นเขตควบคุมมลพิษ ส่งผลให้หลายโครงการต้องปฏิบัติตาม EIA และ EHIA อย่างเคร่งครัด ค่ามาตรฐานบางตัวในตารางด้านล่างอ้างอิงจาก Baseline ทั่วไป กรุณาตรวจสอบ EIA เฉพาะของโรงงานท่านเพื่อความถูกต้องสมบูรณ์ในการออดิท</p>
+                                </div>
+                            </div>
+                            <div style="overflow-x: auto;">
+                                <table class="premium-table std-table" style="width: 100%; border-collapse: collapse;">
+                                    <thead>
+                                        <tr>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Topic / Aspect</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Requirement Summary</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Action Required</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color); font-weight: 500;">Air Quality (VOCs)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">ต้องควบคุมไอระเหยสารอินทรีย์ที่ปากปล่อง (Specific VOCs) อย่างเข้มงวด</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Continuous Monitoring (CEMs) or frequent manual sampling</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color); font-weight: 500;">Buffer Zone</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">ต้องมีพื้นที่สีเขียว (Green Area) ไม่น้อยกว่า 10% ของพื้นที่โรงงาน</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Maintain green belt & trees</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color); font-weight: 500;">Wastewater Recycle</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">ต้องมีระบบหมุนเวียนน้ำกลับมาใช้ใหม่ (Water Re-use) เพื่อลดการระบายทิ้ง</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Zero Liquid Discharge (ZLD) policy consideration</td></tr>
+                                        <tr><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color); font-weight: 500;">Waste Tracking</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">ห้ามฝังกลบของเสียอันตรายในพื้นที่ ต้องส่งกำจัดกับบริษัทที่ได้รับอนุญาตเท่านั้น (E-Manifest)</td><td style="padding: 12px 20px; border-bottom: 1px solid var(--border-color);">Track through Waste Inventory & Manifests</td></tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE: FEEDBACK BOARD -->
+            <div id="page-feedback" class="spa-page" style="display: none;">
+                <header class="topbar">
+                    <div class="header-titles">
+                        <h1>Community Feedback & Reviews</h1>
+                        <p class="subtitle">Share your thoughts, report issues, and help us improve the dashboard.</p>
+                    </div>
+                </header>
+                
+                <div style="padding: 20px; max-width: 900px; margin: 0 auto;">
+                    <!-- Top Actions -->
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; flex-wrap: wrap; gap: 15px;">
+                        <div style="display: flex; align-items: center; gap: 15px;">
+                            <div style="background: rgba(168,85,247,0.1); color: #a855f7; padding: 15px; border-radius: 12px; text-align: center;">
+                                <h2 id="averageRatingText" style="margin: 0; font-size: 2rem;">--</h2>
+                                <div id="averageRatingStars" style="color: #f1c40f; font-size: 1.2rem;"></div>
+                                <p style="margin: 5px 0 0 0; font-size: 0.8rem;">Average Rating</p>
+                            </div>
+                            <div>
+                                <h2 style="margin: 0; color: var(--text-main);">User Reviews</h2>
+                                <p style="margin: 0; color: var(--text-muted);">See what others are saying</p>
+                            </div>
+                        </div>
+                        <button id="openFeedbackFormBtn" style="background: linear-gradient(135deg, #a855f7, #7e22ce); color: white; padding: 12px 24px; border: none; border-radius: 12px; font-weight: 600; font-size: 1rem; cursor: pointer; box-shadow: 0 4px 15px rgba(168, 85, 247, 0.4); display: flex; align-items: center; gap: 8px; transition: transform 0.2s, box-shadow 0.2s;">
+                            <i class="ph-bold ph-pencil-simple" style="font-size: 1.2rem;"></i> Write a Review
+                        </button>
+                    </div>
+
+                    <!-- Feedback Feed -->
+                    <div id="feedbackFeedContainer" style="display: flex; flex-direction: column; gap: 15px;">
+                        <p style="text-align: center; color: var(--text-muted); padding: 40px;">Loading feedback...</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE: WASTE MANAGEMENT -->
+            <div id="page-waste" class="spa-page" style="display: none;">
+                <header class="topbar">
+                    <div class="header-titles">
+                        <h1 data-i18n="header_waste_title">Waste Management</h1>
+                        <p class="subtitle" data-i18n="header_waste_sub">Track waste generation, disposal status, manifests, and recycling performance</p>
+                    </div>
+                </header>
+                
+                <div class="kpi-dashboard" style="padding: 20px;">
+                    <!-- Waste Tabs -->
+                    <div class="kpi-tabs-container" style="margin-bottom: 20px;">
+                        <div class="kpi-tabs" id="wasteTabs" style="display: flex; gap: 10px;">
+                            <button class="kpi-tab active" data-tab="waste-summary" data-i18n="tab_waste_summary">Waste Summary</button>
+                            <button class="kpi-tab" data-tab="waste-inventory" data-i18n="tab_waste_inventory">Waste Inventory</button>
+                        </div>
+                    </div>
+
+                    <div id="waste-summary-tab">
+                    <!-- Data Source Info -->
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <div style="font-size: 14px; color: var(--text-muted);">
+                            <i class="ph ph-cloud-arrow-down"></i> Live Data Sync: <span style="color: var(--accent-green); font-weight: 500;">Connected</span>
+                        </div>
+                    </div>
+
+                    <!-- AI Insights -->
+                    <div class="card soft-shadow" style="margin-bottom: 20px; border-left: 4px solid var(--accent-purple); background: rgba(139, 92, 246, 0.05);">
+                        <div style="padding: 15px 20px; display: flex; align-items: flex-start; gap: 15px;">
+                            <i class="ph-fill ph-magic-wand" style="font-size: 24px; color: var(--accent-purple); margin-top: 2px;"></i>
+                            <div>
+                                <h3 style="margin: 0 0 5px 0; color: var(--text-main); font-size: 1.1rem;">Smart Insights</h3>
+                                <p id="wasteAiInsightText" style="margin: 0; color: var(--text-muted); line-height: 1.5;">Analyzing waste data and quota usage...</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Filter Bar -->
+                    <div class="card soft-shadow" style="padding: 15px 20px; margin-bottom: 20px; display: flex; align-items: center; gap: 15px; flex-wrap: wrap;">
+                        <span style="font-weight: 600; color: var(--text-main);"><i class="ph-fill ph-funnel" style="margin-right: 5px;"></i> Filter Data:</span>
+                        
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <label for="wasteFilterStart" style="font-size: 13px; color: var(--text-muted);">From:</label>
+                            <input type="text" id="wasteFilterStart" placeholder="Select Month" style="padding: 6px 12px; padding-right: 30px; border: 1px solid var(--border-color); border-radius: 6px; background: var(--bg-card) url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2214%22 height=%2214%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%238e8e93%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><rect x=%223%22 y=%224%22 width=%2218%22 height=%2218%22 rx=%222%22 ry=%222%22></rect><line x1=%2216%22 y1=%222%22 x2=%2216%22 y2=%226%22></line><line x1=%228%22 y1=%222%22 x2=%228%22 y2=%226%22></line><line x1=%223%22 y1=%2210%22 x2=%2221%22 y2=%2210%22></line></svg>') no-repeat calc(100% - 10px) center; color: var(--text-main); cursor: pointer; width: 130px; font-family: inherit;">
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <label for="wasteFilterEnd" style="font-size: 13px; color: var(--text-muted);">To:</label>
+                            <input type="text" id="wasteFilterEnd" placeholder="Select Month" style="padding: 6px 12px; padding-right: 30px; border: 1px solid var(--border-color); border-radius: 6px; background: var(--bg-card) url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2214%22 height=%2214%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%238e8e93%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><rect x=%223%22 y=%224%22 width=%2218%22 height=%2218%22 rx=%222%22 ry=%222%22></rect><line x1=%2216%22 y1=%222%22 x2=%2216%22 y2=%226%22></line><line x1=%228%22 y1=%222%22 x2=%228%22 y2=%226%22></line><line x1=%223%22 y1=%2210%22 x2=%2221%22 y2=%2210%22></line></svg>') no-repeat calc(100% - 10px) center; color: var(--text-main); cursor: pointer; width: 130px; font-family: inherit;">
+                        </div>
+                        
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <select id="wasteCodeFilter" style="padding: 6px 12px; border: 1px solid var(--border-color); border-radius: 6px; background: var(--bg-card); color: var(--text-main); font-family: inherit; font-size: 13px; max-width: 250px;">
+                                <option value="">รหัสของเสียทั้งหมด (All Waste)</option>
+                            </select>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 8px;">
+                            <select id="wasteProcessorFilter" style="padding: 6px 12px; border: 1px solid var(--border-color); border-radius: 6px; background: var(--bg-card); color: var(--text-main); font-family: inherit; font-size: 13px; max-width: 250px;">
+                                <option value="">ผู้รับกำจัดทั้งหมด (All Processors)</option>
+                            </select>
+                        </div>
+                        
+                        <button id="btnApplyWasteFilter" class="btn" style="padding: 6px 15px; background: var(--accent-blue); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 500;">Apply</button>
+                        <button id="btnClearWasteFilter" class="btn" style="padding: 6px 15px; background: transparent; color: var(--text-main); border: 1px solid var(--border-color); border-radius: 6px; cursor: pointer; font-weight: 500;">Clear</button>
+                    </div>
+
+                    <!-- Summary Cards -->
+                    <div class="kpis" id="wasteSummaryCards" style="display: grid; grid-template-columns: repeat(6, 1fr); gap: 15px; margin-bottom: 20px;">
+                        <div class="card stat-card soft-shadow" style="padding: 15px;">
+                            <div class="stat-content">
+                                <h3 style="font-size: 13px; color: var(--accent-blue);" data-i18n="waste_msw">MSW</h3>
+                                <p class="stat-value" id="wasteMsw" style="font-size: 1.2rem;">0 Tons</p>
+                            </div>
+                        </div>
+                        <div class="card stat-card soft-shadow" style="padding: 15px;">
+                            <div class="stat-content">
+                                <h3 style="font-size: 13px; color: var(--accent-orange);" data-i18n="waste_haz_mat">Hazardous Material</h3>
+                                <p class="stat-value" id="wasteHazMat" style="font-size: 1.2rem;">0 Tons</p>
+                            </div>
+                        </div>
+                        <div class="card stat-card soft-shadow" style="padding: 15px;">
+                            <div class="stat-content">
+                                <h3 style="font-size: 13px; color: #ff3b30;" data-i18n="waste_haz_ana">Hazard Analysis</h3>
+                                <p class="stat-value" id="wasteHazAna" style="font-size: 1.2rem;">0 Tons</p>
+                            </div>
+                        </div>
+                        <div class="card stat-card soft-shadow" style="padding: 15px;">
+                            <div class="stat-content">
+                                <h3 style="font-size: 13px; color: #8e8e93;" data-i18n="waste_nonhaz">Non-Hazardous</h3>
+                                <p class="stat-value" id="wasteNonHaz" style="font-size: 1.2rem;">0 Tons</p>
+                            </div>
+                        </div>
+                        <div class="card stat-card soft-shadow" style="padding: 15px;">
+                            <div class="stat-content">
+                                <h3 style="font-size: 13px; color: #2bc016;" data-i18n="waste_recycle">Recycle</h3>
+                                <p class="stat-value" id="wasteRecycled" style="font-size: 1.2rem;">0 Tons</p>
+                            </div>
+                        </div>
+                        <div class="card stat-card soft-shadow" style="padding: 15px; background: rgba(43, 192, 22, 0.05); border: 1px solid var(--accent-green);">
+                            <div class="stat-content">
+                                <h3 style="font-size: 13px; color: var(--accent-green);" data-i18n="waste_total">Total Waste Generated</h3>
+                                <p class="stat-value" id="wasteTotal" style="font-size: 1.2rem;">0 Tons</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Overview and Trend Row -->
+                    <div style="display: grid; grid-template-columns: 1fr 2fr; gap: 20px; margin-bottom: 20px;">
+                        <!-- Overview Donut Chart -->
+                        <div class="card soft-shadow" style="padding: 20px;">
+                            <h3 style="margin-top: 0; margin-bottom: 20px; color: var(--text-main);">Overview by Type</h3>
+                            <div class="chart-container" style="position: relative; height: 300px; width: 100%;">
+                                <canvas id="wasteTypeChart"></canvas>
+                            </div>
+                        </div>
+
+                        <!-- Trend Chart -->
+                        <div class="card soft-shadow" style="padding: 20px;">
+                            <h3 style="margin-top: 0; margin-bottom: 20px; color: var(--text-main);" data-i18n="chart_monthly_waste">Monthly Waste Generated by Type</h3>
+                            <div class="chart-container" style="position: relative; height: 300px; width: 100%;">
+                                <canvas id="wasteChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Quota Trackers -->
+                    <div class="card soft-shadow" style="margin-bottom: 20px; padding: 20px;">
+                        <h3 style="margin-top: 0; margin-bottom: 15px; color: var(--text-main);">Quota Compliance</h3>
+                        <div id="wasteQuotaContainer" style="display: flex; flex-direction: column; gap: 15px; max-height: 380px; overflow-y: auto; padding-right: 10px;">
+                            <!-- Progress bars injected by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Data Table -->
+                    <div class="card soft-shadow" style="padding: 0; overflow: hidden; margin-bottom: 20px;">
+                        <div class="card-header" style="padding: 20px; border-bottom: 1px solid var(--border-color); background: var(--bg-color);">
+                            <h3 style="font-size: 1.1rem; color: var(--text-main); margin: 0;">Recent Waste Transport Logs</h3>
+                        </div>
+                        <div style="overflow-x: auto; max-height: 400px; overflow-y: auto;">
+                            <table class="premium-table" style="width: 100%; border-collapse: collapse;">
+                                <thead>
+                                    <tr>
+                                        <th style="text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9em;">เลขอ้างอิง</th>
+                                        <th style="text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9em;">วันที่รถเข้า</th>
+                                        <th style="text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9em;">รหัสของเสีย</th>
+                                        <th style="text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9em;">ชื่อของเสีย</th>
+                                        <th style="text-align: center; padding: 10px 8px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9em;">รหัสวิธีจัดการ</th>
+                                        <th style="text-align: center; padding: 10px 8px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9em;">ทะเบียนพาหนะ</th>
+                                        <th style="text-align: center; padding: 10px 8px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9em;">ทะเบียนพาหนะจังหวัด</th>
+                                        <th style="text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9em;">ความอันตราย</th>
+                                        <th style="text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9em;">ทะเบียนโรงงาน (ผู้รับกำจัด)</th>
+                                        <th style="text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9em;">ชื่อ (ผู้รับกำจัด)</th>
+                                        <th style="text-align: right; padding: 10px 8px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); font-size: 0.9em;">ปริมาณที่ขนส่ง (ตัน)</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="wasteTableBody">
+                                    <!-- Rows populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+
+                    </div> <!-- End Waste Summary Tab -->
+
+                    <div id="waste-inventory-tab" style="display: none;">
+                        <!-- Inventory Dashboard Charts -->
+                        <div style="display: grid; grid-template-columns: 2fr 1fr; gap: 20px; margin-bottom: 20px;">
+                            <div class="card soft-shadow" style="padding: 20px; background: var(--bg-card); display: flex; flex-direction: column;">
+                                <h3 style="font-size: 1.1rem; color: var(--text-main); margin-top: 0; margin-bottom: 20px;">Net Balance by Waste Item (Tons)</h3>
+                                <div style="flex: 1; min-height: 250px; position: relative;">
+                                    <canvas id="inventoryBarChart"></canvas>
+                                </div>
+                            </div>
+                            <div class="card soft-shadow" style="padding: 20px; background: var(--bg-card); display: flex; flex-direction: column;">
+                                <h3 style="font-size: 1.1rem; color: var(--text-main); margin-top: 0; margin-bottom: 20px;">Storage by Category</h3>
+                                <div style="flex: 1; min-height: 250px; position: relative;">
+                                    <canvas id="inventoryDonutChart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Current Inventory (Net Balance) -->
+                        <div class="card soft-shadow" style="padding: 0; overflow: hidden; margin-bottom: 20px;">
+                            <div class="card-header" style="padding: 20px; border-bottom: 1px solid var(--border-color); background: var(--bg-color);">
+                                <h3 style="font-size: 1.1rem; color: var(--text-main); margin: 0;">Current Storage Inventory (Net Balance)</h3>
+                            </div>
+                            <div style="overflow-x: auto;">
+                                <table class="premium-table" style="width: 100%; border-collapse: collapse;">
+                                    <thead>
+                                        <tr>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Description</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Type</th>
+                                            <th style="text-align: right; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Total IN (Tons)</th>
+                                            <th style="text-align: right; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Total OUT (Tons)</th>
+                                            <th style="text-align: right; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Net Balance (Tons)</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="wasteNetBalanceTableBody">
+                                        <!-- Rows populated by JS -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+
+                        <!-- Waste Storage IN/OUT Logs -->
+                        <div class="card soft-shadow" style="padding: 0; overflow: hidden;">
+                            <div class="card-header" style="padding: 20px; border-bottom: 1px solid var(--border-color); background: var(--bg-color); display: flex; justify-content: space-between; align-items: center;">
+                                <h3 style="font-size: 1.1rem; color: var(--text-main); margin: 0;">Waste Storage IN/OUT Logs</h3>
+                                <button id="btnOpenInventoryModal" class="btn" style="padding: 8px 16px; background: var(--accent-blue); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 500; display: flex; align-items: center; gap: 8px;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+                                    บันทึกรับเข้า-จ่ายออก
+                                </button>
+                            </div>
+                            <div style="overflow-x: auto;">
+                                <table class="premium-table" style="width: 100%; border-collapse: collapse;">
+                                    <thead>
+                                        <tr>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Date</th>
+                                            <th style="text-align: center; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Transaction</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Description</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Type</th>
+                                            <th style="text-align: right; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Quantity (Tons)</th>
+                                            <th style="text-align: left; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted);">Source / Destination</th>
+                                            <th style="text-align: center; padding: 12px 20px; border-bottom: 1px solid var(--border-color); color: var(--text-muted); width: 60px;"></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="wasteInventoryTableBody">
+                                        <!-- Rows populated by JS -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div> <!-- End Waste Inventory Tab -->
+                </div>
+            </div>
+
+            <!-- PAGE: ENVIRONMENTAL KPI (MOCKUP) -->
+            <div id="page-kpi" class="spa-page" style="display: none;">
+                <header class="topbar">
+                    <div class="header-titles">
+                        <h1 data-i18n="header_kpi_title">Environmental KPI</h1>
+                        <p class="subtitle" data-i18n="header_kpi_sub">Monitor environmental performance indicators and monthly achievement</p>
+                    </div>
+                </header>
+                <!-- KPI Content -->
+                <!-- KPI Content -->
+                <div class="kpi-dashboard" style="padding: 20px;">
+                    <!-- Data Source Info -->
+                    <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+                        <div style="font-size: 14px; color: var(--text-muted);">
+                            <i class="ph ph-cloud-arrow-down"></i> Live Data Sync: <span id="kpiSyncStatus" style="color: var(--accent-green); font-weight: 500;">Connected</span>
+                            <span style="margin-left: 10px;">Last Updated: <span id="kpiLastUpdated">Loading...</span></span>
+                        </div>
+                    </div>
+
+                    <!-- Category Tabs -->
+                    <div class="kpi-tabs-container" style="margin-bottom: 20px; overflow-x: auto; padding-bottom: 5px;">
+                        <div class="kpi-tabs" id="kpiCategoryTabs" style="display: flex; gap: 10px; min-width: max-content;">
+                            <!-- Tabs populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- KPI Summary Cards -->
+                    <div class="kpis" id="kpiCardsContainer" style="margin-bottom: 20px;">
+                        <!-- Cards dynamically generated here -->
+                    </div>
+
+                    <!-- Main Table -->
+                    <div class="card soft-shadow" style="padding: 0; overflow: hidden;">
+                        <div class="card-header" style="padding: 20px; border-bottom: 1px solid var(--border-color); background: var(--bg-color);">
+                            <h3 id="kpiTableTitle" style="font-size: 1.1rem; color: var(--text-main);">Category Details</h3>
+                            <p id="kpiTableDesc" style="color: var(--text-muted); font-size: 13px; margin-top: 5px;"></p>
+                        </div>
+                        <div class="table-responsive" style="overflow-x: auto;">
+                            <table class="kpi-table" id="kpiDataTable" style="width: 100%; border-collapse: collapse; text-align: left;">
+                                <thead>
+                                    <tr style="background: var(--bg-color); border-bottom: 2px solid var(--border-color);">
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase;">KPI</th>
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase;">Description</th>
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase;">Target</th>
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase;">Actual</th>
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase; text-align: center;">Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE: ENVIRONMENTAL MONTHLY KPI -->
+            <div id="page-monthly-kpi" class="spa-page" style="display: none;">
+                <header class="topbar" style="display: flex; justify-content: space-between; align-items: center;">
+                    <div class="header-titles">
+                        <h1 data-i18n="header_kpi_title">Environmental Monthly KPI</h1>
+                        <p class="subtitle" data-i18n="header_kpi_sub">Track month-over-month performance and analytical trends</p>
+                    </div>
+                    <div class="month-selector" style="display: flex; align-items: center; gap: 10px; background: var(--bg-card); padding: 5px 15px; border-radius: 20px; border: 1px solid var(--border-color);">
+                        <i class="ph ph-calendar" style="color: var(--text-muted);"></i>
+                        <select id="monthlyKpiMonthSelect" style="background: transparent; border: none; color: var(--text-main); font-weight: 500; font-size: 14px; outline: none; cursor: pointer;">
+                            <!-- Populated by JS -->
+                        </select>
+                    </div>
+                </header>
+                
+                <div style="padding: 20px;">
+                    <!-- Summary Cards -->
+                    <div class="kpis" id="monthlyKpiCardsContainer" style="margin-bottom: 30px;">
+                        <!-- Populated by JS -->
+                    </div>
+
+                    <!-- Chart Section -->
+                    <div class="card soft-shadow" style="margin-bottom: 30px; padding: 20px;">
+                        <h3 style="font-size: 1.1rem; color: var(--text-main); margin-bottom: 20px;">6-Month Compliance Trend</h3>
+                        <div style="height: 300px; width: 100%;">
+                            <canvas id="monthlyKpiTrendChart"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- Category Table -->
+                    <div class="card soft-shadow" style="padding: 0; overflow: hidden;">
+                        <div class="card-header" style="padding: 20px; border-bottom: 1px solid var(--border-color); background: var(--bg-color);">
+                            <h3 style="font-size: 1.1rem; color: var(--text-main);">Category Performance Breakdown</h3>
+                        </div>
+                        <div class="table-responsive" style="overflow-x: auto;">
+                            <table class="kpi-table" id="monthlyKpiDataTable" style="width: 100%; border-collapse: collapse; text-align: left;">
+                                <thead>
+                                    <tr style="background: var(--bg-color); border-bottom: 2px solid var(--border-color);">
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase;">Category</th>
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase;">Area</th>
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase; text-align: center;">Monitored Points</th>
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase;">Point Name</th>
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase; text-align: center;">Number of Parameters</th>
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase; text-align: center;">Passed / Failed</th>
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase; text-align: center;">Compliance %</th>
+                                        <th style="padding: 15px 20px; font-weight: 600; color: var(--text-muted); font-size: 13px; text-transform: uppercase; text-align: center;">Status</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Populated by JS -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGE: ORIGINAL DASHBOARD -->
+            <div id="page-dashboard" class="spa-page" style="display: none;">
+                <header class="topbar">
+                    <div class="header-titles">
+                        <h1 data-i18n="header_dashboard_title">Environmental Dashboard</h1>
+                        <p class="subtitle" data-i18n="header_dashboard_sub">Real-time monitoring and analytics</p>
+                </div>
+                <div class="header-actions">
+                    <div class="date-display" id="currentDate"></div>
+                    
+
+
+                    <button class="btn-secondary" id="presentationModeBtn" title="Presentation Mode"><i class="ph ph-projector-screen-chart"></i> Presentation</button>
+                    <button class="btn-secondary" id="exportGraphBtn" title="Save Graph Image"><i class="ph ph-image"></i> Save Graph</button>
+                    <button class="btn-secondary" id="exportDataBtn" title="Export to CSV"><i class="ph ph-file-csv"></i> Export Data</button>
+                    <button class="btn-icon" id="settingsBtn" title="Admin: Export Feedbacks"><i class="ph ph-gear"></i></button>
+                </div>
+            </header>
+
+            <!-- Horizontal Data Filters -->
+            <div class="horizontal-filters-bar soft-shadow" id="dashboardFilters">
+                <div class="h-filter-group">
+                    <label for="startDateFilter"><i class="ph ph-calendar-plus"></i> Start Date</label>
+                    <input type="date" id="startDateFilter" class="modern-input">
+                </div>
+                <div class="h-filter-group">
+                    <label for="endDateFilter"><i class="ph ph-calendar-check"></i> End Date</label>
+                    <input type="date" id="endDateFilter" class="modern-input">
+                </div>
+                <div class="h-filter-group">
+                    <label for="typeFilter"><i class="ph ph-funnel"></i> Environment Type</label>
+                    <div class="select-wrapper">
+                        <select id="typeFilter" class="modern-input"></select>
+                        <i class="ph ph-caret-down select-arrow"></i>
+                    </div>
+                </div>
+                <div class="h-filter-group">
+                    <label for="parameterFilter"><i class="ph ph-flask"></i> Parameter</label>
+                    <div class="select-wrapper">
+                        <select id="parameterFilter" class="modern-input"></select>
+                        <i class="ph ph-caret-down select-arrow"></i>
+                    </div>
+                </div>
+                <div class="h-filter-group">
+                    <label for="locationFilter"><i class="ph ph-map-pin"></i> Location</label>
+                    <div class="select-wrapper">
+                        <select id="locationFilter" class="modern-input"></select>
+                        <i class="ph ph-caret-down select-arrow"></i>
+                    </div>
+                </div>
+                <div class="h-filter-group">
+                    <label for="samplingPointFilter"><i class="ph ph-target"></i> Sampling Point</label>
+                    <div class="select-wrapper">
+                        <select id="samplingPointFilter" class="modern-input"></select>
+                        <i class="ph ph-caret-down select-arrow"></i>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KPI Cards -->
+            <section class="kpis">
+                <div class="kpi-card soft-shadow">
+                    <div class="kpi-header">
+                        <div class="kpi-icon-wrapper blue"><i class="ph-fill ph-database"></i></div>
+                        <h3>Total Records</h3>
+                    </div>
+                    <div id="kpi-total" class="kpi-value">0</div>
+                    <div class="kpi-trend neutral"><i class="ph ph-minus"></i> Updated Live</div>
+                </div>
+                
+                <div class="kpi-card soft-shadow">
+                    <div class="kpi-header">
+                        <div class="kpi-icon-wrapper teal"><i class="ph-fill ph-trend-up"></i></div>
+                        <h3 id="kpi-avg-label">Average Value <span class="unit"></span></h3>
+                    </div>
+                    <div id="kpi-avg" class="kpi-value">0.0</div>
+                    <div id="kpi-avg-trend" class="kpi-trend positive"><i class="ph ph-check-circle"></i> Within Limits</div>
+                </div>
+                
+                <div class="kpi-card soft-shadow alert-card-container">
+                    <div class="kpi-header">
+                        <div class="kpi-icon-wrapper orange"><i class="ph-fill ph-warning-circle"></i></div>
+                        <h3 id="kpi-max-label">Maximum Detected <span class="unit"></span></h3>
+                    </div>
+                    <div id="kpi-max" class="kpi-value">0.0</div>
+                    <div class="kpi-trend warning"><i class="ph ph-warning"></i> Peak Reading</div>
+                </div>
+                
+                <div class="kpi-card soft-shadow">
+                    <div class="kpi-header">
+                        <div class="kpi-icon-wrapper purple"><i class="ph-fill ph-scales"></i></div>
+                        <h3 id="kpi-std-label">Standard Limit <span class="unit"></span></h3>
+                    </div>
+                    <div id="kpi-std" class="kpi-value">--</div>
+                    <div class="kpi-trend neutral"><i class="ph ph-shield-check"></i> Regulatory</div>
+                </div>
+            </section>
+
+            <!-- AI Insights Panel -->
+            <section class="ai-insights soft-shadow" id="aiInsightsPanel" style="display: none;">
+                <i class="ph-fill ph-robot ai-icon"></i>
+                <div class="ai-text" id="aiInsightsText" style="flex:1;">
+                    <strong>AI Analysis:</strong> Calculating trends...
+                </div>
+                <button id="readAiBtn" class="btn-icon" title="Listen to AI Analysis" style="background:none; border:none; color:var(--text-color); cursor:pointer; font-size:1.5rem; padding: 5px; margin-left:15px; border-left: 1px solid var(--border-color); padding-left: 15px;"><i class="ph-fill ph-speaker-high"></i></button>
+            </section>
+
+            <!-- Chart Section -->
+            <section class="chart-section soft-shadow">
+
+                <div class="section-header">
+                    <h2>Historical Analysis & Forecast</h2>
+                    <div class="chart-controls" style="display: flex; gap: 10px; align-items: center;">
+                        <button class="btn-secondary" id="exportDataBtn" style="padding: 4px 10px; font-size: 0.8rem; border-radius: 4px;"><i class="ph ph-download-simple"></i> Export CSV</button>
+                        <span class="badge ai-badge" id="chart-badge"><i class="ph-fill ph-sparkle"></i> AI Predictive Enabled</span>
+                    </div>
+                </div>
+                <div class="playback-bar" id="playbackBar">
+                    <button class="playback-btn" id="playBtn"><i class="ph-fill ph-play" id="playIcon"></i></button>
+                    <span id="playbackDate" style="font-weight: bold; min-width: 120px; text-align: center;">Timeline</span>
+                    <input type="range" id="playbackSlider" min="0" max="100" value="100" style="flex: 1; cursor: pointer;">
+                </div>
+                <div class="chart-container">
+                    <canvas id="bodChart"></canvas>
+                </div>
+            </section>
+
+            <!-- Data Table Section -->
+            <section class="table-section soft-shadow">
+                <div class="section-header">
+                    <h2>Recent Data Logs</h2>
+                    <div class="select-wrapper">
+                        <select id="tableStatusFilter" class="modern-input" style="padding: 6px 32px 6px 12px; font-size: 13px;">
+                            <option value="All">All Status</option>
+                            <option value="Pass">✅ Pass</option>
+                            <option value="Warning">⚠️ Warning</option>
+                            <option value="Fail">❌ Fail</option>
+                        </select>
+                        <i class="ph ph-caret-down select-arrow"></i>
+                    </div>
+                </div>
+                <div class="table-container">
+                    <table id="dataTable" class="modern-table">
+                        <thead>
+                            <tr>
+                                <th data-i18n="th_date">Date <i class="ph-fill ph-clock"></i></th>
+                                <th data-i18n="th_location">Location</th>
+                                <th data-i18n="th_sampling">Sampling Point</th>
+                                <th id="th-result" data-i18n="th_result">Result</th>
+                                <th id="th-standard" data-i18n="th_standards">Standard</th>
+                                <th data-i18n="th_status">Status</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Rows will be injected by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+            <!-- End of Original Dashboard -->
+            </div>
+
+        </main>
+    </div>
+
+    <!-- Feedback Modal -->
+
+    <div id="feedbackModal" class="modal-overlay" style="display: none;">
+        <div class="modal-content soft-shadow">
+            <button id="closeFeedback" class="modal-close"><i class="ph ph-x"></i></button>
+            
+            <div id="feedbackFormContainer">
+                <div class="modal-header">
+                    <i class="ph-fill ph-star" style="color: var(--accent-orange); font-size: 32px;"></i>
+                    <h2>Rate Your Experience</h2>
+                    <p>How satisfied are you with this dashboard?</p>
+                </div>
+                
+                <div class="star-rating" id="starRating">
+                    <i class="ph-fill ph-star star-icon" data-value="1"></i>
+                    <i class="ph-fill ph-star star-icon" data-value="2"></i>
+                    <i class="ph-fill ph-star star-icon" data-value="3"></i>
+                    <i class="ph-fill ph-star star-icon" data-value="4"></i>
+                    <i class="ph-fill ph-star star-icon" data-value="5"></i>
+                </div>
+                
+                <textarea id="feedbackComment" class="modern-input" placeholder="Tell us what you love or how we can improve..." rows="3" style="margin-bottom: 20px; resize: none;"></textarea>
+                
+                <button id="submitFeedback" class="btn-primary" style="width: 100%;">Submit Feedback</button>
+            </div>
+            
+            <div id="feedbackSuccess" style="display: none; text-align: center; padding: 20px 0;">
+                <i class="ph-fill ph-check-circle" style="color: var(--accent-green); font-size: 48px; margin-bottom: 16px;"></i>
+                <h2>Thank You!</h2>
+                <p style="color: var(--text-muted); margin-top: 8px;">Your feedback helps us innovate and improve.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Root Cause Analysis Modal -->
+    <div id="rcaModal" class="modal-overlay" style="display: none;">
+        <div class="modal-content soft-shadow">
+            <button id="closeRcaModal" class="modal-close"><i class="ph ph-x"></i></button>
+            <div class="modal-header">
+                <i class="ph-fill ph-warning-circle" style="color: var(--accent-red); font-size: 32px;"></i>
+                <h2>Root Cause Analysis</h2>
+                <p id="rcaDetails" style="color: var(--text-muted); margin-top: 5px; font-size: 0.9rem;">Date: -, Location: -</p>
+            </div>
+            
+            <textarea id="rcaComment" class="modern-input" placeholder="Enter root cause (e.g. Heavy rain, Pump failure)..." rows="3" style="margin-bottom: 20px; resize: none;"></textarea>
+            
+            <div style="display: flex; gap: 10px;">
+                <button id="deleteRcaBtn" class="btn-primary" style="flex: 1; background: var(--bg-card); color: var(--accent-red); border: 1px solid var(--accent-red); display: none;">Delete</button>
+                <button id="saveRcaBtn" class="btn-primary" style="flex: 2;">Save Analysis</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Screen -->
+    <div id="loginScreen" class="login-screen">
+        <div class="login-box soft-shadow">
+            <div class="login-logo" style="background: transparent; width: 100%; height: auto; border-radius: 0; margin-bottom: 0.5rem;">
+                <img src="assets/AGC-logo.jpg" alt="AGC Vinythai Logo" style="height: 100px; object-fit: contain;">
+            </div>
+            <p style="margin-top: -0.5rem;">Internal Monitoring Dashboard</p>
+            
+            <div class="login-form">
+                <div class="form-group">
+                    <label><i class="ph ph-user"></i> Username</label>
+                    <input type="text" id="loginUser" placeholder="Enter Username">
+                </div>
+                <div class="form-group">
+                    <label><i class="ph ph-lock"></i> Password</label>
+                    <input type="password" id="loginPass" placeholder="Enter Password" autocomplete="new-password">
+                </div>
+                <div id="loginError" class="login-error" style="display: none; color: var(--accent-red); font-size: 0.85rem; margin-top: 0.5rem; text-align: center;">
+                    <i class="ph ph-warning-circle"></i> Incorrect Username or Password
+                </div>
+                <button id="loginBtn" class="btn-primary" style="width: 100%; margin-top: 1.5rem; justify-content: center;"><i class="ph ph-sign-in"></i> Secure Login</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Inventory Record Modal Mockup -->
+    <div id="inventoryModal" class="modal" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.5); z-index: 9999; justify-content: center; align-items: center; backdrop-filter: blur(4px);">
+        <div class="modal-content card" style="width: 100%; max-width: 500px; background: #ffffff; border-radius: 12px; padding: 0; box-shadow: 0 10px 30px rgba(0,0,0,0.2); overflow: hidden;">
+            <div style="padding: 20px; border-bottom: 1px solid #eeeeee; background: #fafafa; display: flex; justify-content: space-between; align-items: center;">
+                <h3 style="margin: 0; font-size: 1.2rem; color: #333333;">บันทึกข้อมูลรับเข้า-จ่ายออกของเสีย</h3>
+                <button id="btnCloseInventoryModal" style="background: none; border: none; color: #888888; cursor: pointer; padding: 4px;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+                </button>
+            </div>
+            <div style="padding: 20px; display: flex; flex-direction: column; gap: 16px;">
+                <!-- Transaction Type -->
+                <div>
+                    <label style="display: block; font-size: 0.9rem; color: #666666; margin-bottom: 8px;">ประเภทรายการ (Transaction)</label>
+                    <div style="display: flex; gap: 12px;">
+                        <label style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px; border: 1px solid var(--accent-green); background: rgba(46, 204, 113, 0.1); color: var(--accent-green); border-radius: 8px; cursor: pointer; font-weight: 500;">
+                            <input type="radio" name="invTransactionType" value="IN" checked style="accent-color: var(--accent-green);"> รับเข้า (IN)
+                        </label>
+                        <label style="flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; padding: 10px; border: 1px solid #dddddd; color: #888888; border-radius: 8px; cursor: pointer; font-weight: 500;">
+                            <input type="radio" name="invTransactionType" value="OUT" style="accent-color: var(--accent-orange);"> จ่ายออก (OUT)
+                        </label>
+                    </div>
+                </div>
+                <!-- Date -->
+                <div>
+                    <label style="display: block; font-size: 0.9rem; color: #666666; margin-bottom: 8px;">วันที่ (Date)</label>
+                    <input type="date" id="invDate" style="width: 100%; padding: 10px 12px; border: 1px solid #cccccc; border-radius: 6px; background: #ffffff; color: #333333; font-family: inherit;">
+                </div>
+                <!-- Waste Item (Dynamic from wasteData) -->
+                <div>
+                    <label style="display: block; font-size: 0.9rem; color: #666666; margin-bottom: 8px;">รายการของเสีย (Waste Item)</label>
+                    <select id="invWasteItem" style="width: 100%; padding: 10px 12px; border: 1px solid #cccccc; border-radius: 6px; background: #ffffff; color: #333333; font-family: inherit;">
+                        <option value="">-- กรุณาเลือกรายการของเสีย --</option>
+                    </select>
+                    <input type="text" id="invWasteItemOther" placeholder="โปรดระบุรายการของเสีย..." style="display: none; width: 100%; padding: 10px 12px; margin-top: 8px; border: 1px solid #cccccc; border-radius: 6px; background: #ffffff; color: #333333; font-family: inherit;">
+                </div>
+                <!-- Waste Type -->
+                <div>
+                    <label style="display: block; font-size: 0.9rem; color: #666666; margin-bottom: 8px;">ประเภทของเสีย (Waste Type)</label>
+                    <select id="invWasteType" style="width: 100%; padding: 10px 12px; border: 1px solid #cccccc; border-radius: 6px; background: #ffffff; color: #333333; font-family: inherit;">
+                        <option value="Non-Hazardous">Non-Hazardous</option>
+                        <option value="Hazardous">Hazardous</option>
+                        <option value="Municipal Solid Waste">Municipal Solid Waste (MSW)</option>
+                        <option value="Recycle">Recycle</option>
+                        <option value="Other">อื่นๆ (Other)</option>
+                    </select>
+                </div>
+                <!-- Quantity -->
+                <div>
+                    <label style="display: block; font-size: 0.9rem; color: #666666; margin-bottom: 8px;">ปริมาณ / Quantity (Tons)</label>
+                    <input type="number" id="invQuantity" step="0.01" min="0" placeholder="0.00" style="width: 100%; padding: 10px 12px; border: 1px solid #cccccc; border-radius: 6px; background: #ffffff; color: #333333; font-family: inherit;">
+                </div>
+                <!-- Source / Destination -->
+                <div>
+                    <label style="display: block; font-size: 0.9rem; color: #666666; margin-bottom: 8px;">แหล่งที่มา / ปลายทาง (Source / Destination)</label>
+                    <input type="text" id="invSource" placeholder="เช่น Production Line 1 หรือ ชื่อโรงกำจัด" style="width: 100%; padding: 10px 12px; border: 1px solid #cccccc; border-radius: 6px; background: #ffffff; color: #333333; font-family: inherit;">
+                </div>
+            </div>
+            <div style="padding: 20px; border-top: 1px solid #eeeeee; background: #fafafa; display: flex; justify-content: flex-end; gap: 12px;">
+                <button id="btnCancelInventoryModal" class="btn" style="padding: 10px 20px; background: #ffffff; color: #333333; border: 1px solid #cccccc; border-radius: 6px; cursor: pointer; font-weight: 500;">ยกเลิก</button>
+                <button id="btnSaveInventoryModal" class="btn" style="padding: 10px 20px; background: var(--accent-blue); color: white; border: none; border-radius: 6px; cursor: pointer; font-weight: 500;">บันทึกข้อมูล</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Command Palette Modal -->
+    <div id="cmdPaletteModal" class="modal-overlay" style="display: none;">
+        <div class="cmd-palette">
+            <div class="cmd-search">
+                <i class="ph ph-magnifying-glass"></i>
+                <input type="text" id="cmdInput" placeholder="Search pages, parameters, or actions...">
+            </div>
+            <div class="cmd-results" id="cmdResults">
+                <!-- Results populated by JS -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Write Review Modal -->
+    <div id="writeReviewModal" class="modal-overlay" style="display: none; align-items: center; justify-content: center;">
+        <div class="modal-content" style="max-width: 500px; background: #ffffff; border-radius: 20px; box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25); border: 1px solid rgba(255,255,255,0.2); padding: 35px; position: relative;">
+            <div style="text-align: center; margin-bottom: 25px;">
+                <h2 style="color: #0f172a; margin: 0; font-size: 1.8rem; font-weight: 700;">Write a Review</h2>
+                <p style="color: #64748b; margin-top: 5px; font-size: 0.95rem;">Share your experience with us</p>
+                <button class="close-modal" style="position: absolute; top: 20px; right: 20px; background: #f1f5f9; border: none; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; cursor: pointer; color: #64748b; transition: all 0.2s;"><i class="ph-bold ph-x"></i></button>
+            </div>
+            
+            <div class="modal-body">
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 8px; color: #475569; font-weight: 600; font-size: 0.95rem;">Your Name (Optional)</label>
+                    <input type="text" id="reviewAuthor" placeholder="e.g. Somchai (or leave blank for Anonymous)" style="width: 100%; padding: 14px 16px; border-radius: 12px; border: 1px solid #e2e8f0; background: #f8fafc; color: #0f172a; font-size: 1rem; outline: none; transition: all 0.2s; box-sizing: border-box;">
+                </div>
+                
+                <div style="margin-bottom: 25px; text-align: center; background: #f8fafc; padding: 20px; border-radius: 16px; border: 1px solid #e2e8f0;">
+                    <label style="display: block; margin-bottom: 12px; color: #475569; font-weight: 600; font-size: 0.95rem;">Tap to Rate</label>
+                    <div class="star-rating" id="reviewStarRating" style="font-size: 2.8rem; color: #cbd5e1; cursor: pointer; display: flex; justify-content: center; gap: 8px; transition: all 0.2s;">
+                        <i class="ph-fill ph-star" data-rating="1" style="transition: transform 0.1s;"></i>
+                        <i class="ph-fill ph-star" data-rating="2" style="transition: transform 0.1s;"></i>
+                        <i class="ph-fill ph-star" data-rating="3" style="transition: transform 0.1s;"></i>
+                        <i class="ph-fill ph-star" data-rating="4" style="transition: transform 0.1s;"></i>
+                        <i class="ph-fill ph-star" data-rating="5" style="transition: transform 0.1s;"></i>
+                    </div>
+                </div>
+
+                <div style="margin-bottom: 20px;">
+                    <label style="display: block; margin-bottom: 8px; color: #475569; font-weight: 600; font-size: 0.95rem;">Category</label>
+                    <select id="reviewCategory" style="width: 100%; padding: 14px 16px; border-radius: 12px; border: 1px solid #e2e8f0; background: #f8fafc; color: #0f172a; font-size: 1rem; outline: none; box-sizing: border-box; appearance: none; cursor: pointer;">
+                        <option value="Feature Request">💡 Feature Request</option>
+                        <option value="Bug Report">🐛 Bug Report</option>
+                        <option value="UI/UX">🎨 UI/UX</option>
+                        <option value="General Feedback" selected>📝 General Feedback</option>
+                    </select>
+                </div>
+
+                <div style="margin-bottom: 25px;">
+                    <label style="display: block; margin-bottom: 8px; color: #475569; font-weight: 600; font-size: 0.95rem;">Your Feedback</label>
+                    <textarea id="reviewComment" rows="4" placeholder="Tell us what you love or how we can improve..." style="width: 100%; padding: 16px; border-radius: 12px; border: 1px solid #e2e8f0; background: #f8fafc; color: #0f172a; font-size: 1rem; outline: none; box-sizing: border-box; resize: none; font-family: inherit;"></textarea>
+                </div>
+
+                <button id="submitReviewBtn" style="width: 100%; background: linear-gradient(135deg, #a855f7, #7e22ce); color: white; padding: 16px; border: none; border-radius: 14px; font-weight: 600; font-size: 1.1rem; cursor: pointer; transition: all 0.3s ease; box-shadow: 0 10px 20px rgba(168, 85, 247, 0.3); display: flex; align-items: center; justify-content: center; gap: 8px;">
+                    <i class="ph-bold ph-paper-plane-right"></i> Submit Review
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Data and Application Logic -->
+    <script src="js/lang.js"></script>
+    <script src="js/lab_reports_data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

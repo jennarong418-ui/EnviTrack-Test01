@@ -1,0 +1,358 @@
+{
+    "meta": {
+        "lastUpdated": "2026-06-20",
+        "author": "EHS Team"
+    },
+    "categories": [
+        {
+            "id": "cat1",
+            "title": "1. Compliance",
+            "fullName": "1. Compliance Performance",
+            "description": "Monitor compliance with legal requirements, EIA/IEE commitments, permits, and internal environmental standards.",
+            "kpis": [
+                {
+                    "name": "Legal Compliance Rate",
+                    "desc": "Percentage of environmental requirements complied with",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Environmental Monitoring Compliance",
+                    "desc": "Percentage of monitoring results within legal or internal limits",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Number of Exceedance Cases",
+                    "desc": "Number of cases where results exceed applicable limits",
+                    "target": "0 case",
+                    "actual": "0 case",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Regulatory Report Submission",
+                    "desc": "Percentage of reports submitted on time",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Permit / License Validity",
+                    "desc": "Status of environmental permits and licenses",
+                    "target": "No expired permit",
+                    "actual": "No permit pending renewal",
+                    "status": "Achieved"
+                }
+            ]
+        },
+        {
+            "id": "cat2",
+            "title": "2. Monitoring",
+            "fullName": "2. Environmental Monitoring Performance",
+            "description": "Tracks whether environmental monitoring activities are completed according to the approved monitoring plan.",
+            "kpis": [
+                {
+                    "name": "Monitoring Completion Rate",
+                    "desc": "Percentage of monitoring activities completed as planned",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "On-time Sampling Rate",
+                    "desc": "Percentage of sampling activities completed on schedule",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Lab Report On-time Rate",
+                    "desc": "Percentage of laboratory reports received on time",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Abnormal Result Count",
+                    "desc": "Number of abnormal or unusual monitoring results",
+                    "target": "0 case",
+                    "actual": "0 case",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Parameters Near Limit",
+                    "desc": "Number of parameters approaching legal or internal limits",
+                    "target": "As low as possible",
+                    "actual": "0 parameter(s)",
+                    "status": "Achieved"
+                }
+            ]
+        },
+        {
+            "id": "cat3",
+            "title": "3. Water & WW",
+            "fullName": "3. Water and Wastewater Performance",
+            "description": "Focuses on wastewater, stormwater, wastewater treatment systems, and water consumption.",
+            "kpis": [
+                {
+                    "name": "Wastewater Compliance Rate",
+                    "desc": "Percentage of wastewater results within standard limits",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "pH Out-of-Range Count",
+                    "desc": "Number of pH results outside the required range",
+                    "target": "0 case",
+                    "actual": "0 case",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "COD / BOD / TSS Trend",
+                    "desc": "Monthly trend of key wastewater parameters",
+                    "target": "Stable or decreasing",
+                    "actual": "Decreasing",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Conductivity Abnormal Trend",
+                    "desc": "Number of abnormal conductivity events",
+                    "target": "0 case",
+                    "actual": "1 event",
+                    "status": "Failed"
+                },
+                {
+                    "name": "Water Reuse Rate",
+                    "desc": "Percentage of water reused in the process",
+                    "target": "Company target",
+                    "actual": "Exceeds target",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Water Consumption Intensity",
+                    "desc": "Water consumption per unit of production",
+                    "target": "Company target",
+                    "actual": "Within target",
+                    "status": "Achieved"
+                }
+            ]
+        },
+        {
+            "id": "cat4",
+            "title": "4. Air Emission",
+            "fullName": "4. Air Emission Performance",
+            "description": "Tracks stack emission performance, air pollution control systems, and online monitoring systems where applicable.",
+            "kpis": [
+                {
+                    "name": "Stack Emission Compliance Rate",
+                    "desc": "Percentage of stack emission results within standard limits",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "CEMS / Analyzer Availability",
+                    "desc": "Availability of continuous monitoring systems",
+                    "target": "≥95–98%",
+                    "actual": "99.2%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Scrubber Availability",
+                    "desc": "Availability of air pollution control systems",
+                    "target": "≥98%",
+                    "actual": "97.5%",
+                    "status": "Warning"
+                },
+                {
+                    "name": "Air Emission Alarm Count",
+                    "desc": "Number of air emission-related alarms",
+                    "target": "0 or controlled",
+                    "actual": "1 alarm(s)",
+                    "status": "Warning"
+                },
+                {
+                    "name": "NOx / HCl / Cl₂ / Dust Trend",
+                    "desc": "Monthly trend of key air emission parameters",
+                    "target": "Stable or decreasing",
+                    "actual": "Stable",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "APC System Downtime",
+                    "desc": "Downtime of air pollution control systems",
+                    "target": "As low as possible",
+                    "actual": "0 hour(s)",
+                    "status": "Achieved"
+                }
+            ]
+        },
+        {
+            "id": "cat5",
+            "title": "5. Waste",
+            "fullName": "5. Waste Management Performance",
+            "description": "Monitors waste generation, waste disposal, recycling, and waste documentation.",
+            "kpis": [
+                {
+                    "name": "Total Waste Generation",
+                    "desc": "Total amount of waste generated per month",
+                    "target": "Company target",
+                    "actual": "Below target",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Hazardous Waste Generation",
+                    "desc": "Amount of hazardous waste generated",
+                    "target": "Company target",
+                    "actual": "Slightly above target",
+                    "status": "Warning"
+                },
+                {
+                    "name": "Waste Recycle Rate",
+                    "desc": "Percentage of waste sent for recycling or recovery",
+                    "target": "Company target",
+                    "actual": "85%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Waste Disposal Cost",
+                    "desc": "Monthly cost of waste disposal",
+                    "target": "Controlled",
+                    "actual": "Within budget",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Waste Storage Compliance",
+                    "desc": "Compliance with waste storage requirements",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Manifest Completion Rate",
+                    "desc": "Percentage of completed waste manifests",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Waste Intensity",
+                    "desc": "Waste generation per unit of production",
+                    "target": "Company target",
+                    "actual": "On target",
+                    "status": "Achieved"
+                }
+            ]
+        },
+        {
+            "id": "cat6",
+            "title": "6. Incidents",
+            "fullName": "6. Environmental Incident and Complaint Performance",
+            "description": "Tracks environmental incidents, complaints, spill cases, and response effectiveness.",
+            "kpis": [
+                {
+                    "name": "Environmental Complaint",
+                    "desc": "Number of environmental complaints received",
+                    "target": "0 case",
+                    "actual": "1 case",
+                    "status": "Failed"
+                },
+                {
+                    "name": "Environmental Incident",
+                    "desc": "Number of environmental incidents",
+                    "target": "0 case",
+                    "actual": "1 case",
+                    "status": "Failed"
+                },
+                {
+                    "name": "Spill Case",
+                    "desc": "Number of chemical or wastewater spill cases",
+                    "target": "0 case",
+                    "actual": "1 minor spill",
+                    "status": "Failed"
+                },
+                {
+                    "name": "Odor / Noise Complaint",
+                    "desc": "Number of odor or noise-related complaints",
+                    "target": "0 case",
+                    "actual": "0 case",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Repeat Issue",
+                    "desc": "Number of repeated environmental issues",
+                    "target": "0 case",
+                    "actual": "0 case",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Response Time",
+                    "desc": "Time required to respond after receiving a report",
+                    "target": "Company target",
+                    "actual": "Under 2 hours",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Closure Time",
+                    "desc": "Time required to close environmental cases",
+                    "target": "Company target",
+                    "actual": "Pending 1 case",
+                    "status": "Warning"
+                }
+            ]
+        },
+        {
+            "id": "cat7",
+            "title": "7. Corrective Actions",
+            "fullName": "7. Corrective Action Performance",
+            "description": "Monitors whether corrective and preventive actions are properly followed up and closed on time.",
+            "kpis": [
+                {
+                    "name": "Open Action Items",
+                    "desc": "Number of action items not yet closed",
+                    "target": "As low as possible",
+                    "actual": "1 item(s)",
+                    "status": "Warning"
+                },
+                {
+                    "name": "Overdue Action Items",
+                    "desc": "Number of action items exceeding due date",
+                    "target": "0 item",
+                    "actual": "0 item",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "On-time Closure Rate",
+                    "desc": "Percentage of actions closed within due date",
+                    "target": "≥95%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Repeat Finding",
+                    "desc": "Number of repeated findings or issues",
+                    "target": "0 case",
+                    "actual": "0 case",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Root Cause Analysis Completion",
+                    "desc": "Percentage of issues with completed root cause analysis",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                },
+                {
+                    "name": "Effectiveness Verification",
+                    "desc": "Percentage of actions verified after completion",
+                    "target": "100%",
+                    "actual": "100%",
+                    "status": "Achieved"
+                }
+            ]
+        }
+    ]
+}
