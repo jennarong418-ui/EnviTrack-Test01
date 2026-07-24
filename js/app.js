@@ -1338,29 +1338,17 @@ init = function() {
                 comment
             };
 
-            submitReviewBtn.innerHTML = '<i class="ph ph-spinner ph-spin"></i> Submitting...';
-            submitReviewBtn.disabled = true;
+                        const subject = encodeURIComponent("New Dashboard Review: $category ($reviewSelectedRating/5 Stars)");
+            const body = encodeURIComponent("Author: $author
+Category: $category
+Rating: $reviewSelectedRating / 5 Stars
 
-            try {
-                const res = await fetch('/api/feedback', {
-                    method: 'POST',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify(payload)
-                });
-                
-                if(res.ok) {
-                    writeReviewModal.style.display = 'none';
-                    loadFeedbackBoard();
-                } else {
-                    alert("Failed to submit feedback. Ensure the local server is running.");
-                }
-            } catch(e) {
-                console.error("Error submitting feedback:", e);
-                alert("Error submitting feedback.");
-            } finally {
-                submitReviewBtn.innerHTML = 'Submit Review';
-                submitReviewBtn.disabled = false;
-            }
+Review Details:
+$comment");
+            window.location.href = "mailto:admin.env@example.com?subject=$subject&body=$body";
+            
+            writeReviewModal.style.display = 'none';
+            alert("Because the dashboard is hosted on GitHub Pages (static site), your review will be sent via email. The administrator will manually add it to the board.");
         });
     }
 
@@ -1372,7 +1360,7 @@ init = function() {
         container.innerHTML = '<p style="text-align: center; color: var(--text-muted); padding: 40px;"><i class="ph ph-spinner ph-spin" style="font-size: 2rem;"></i> Loading...</p>';
         
         try {
-            const res = await fetch('/api/feedback?t=' + Date.now());
+            const res = await fetch('data/feedback_database.json?t=' + Date.now());
             if (!res.ok) throw new Error('Failed to fetch');
             const data = await res.json();
             
@@ -3327,4 +3315,5 @@ function setupWasteFilters() {
         });
     }
 }
+
 
