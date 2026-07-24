@@ -1,4 +1,4 @@
-﻿window.onerror = function(msg, url, line, col, error) {
+window.onerror = function(msg, url, line, col, error) {
     console.error("Error: " + msg + "\nLine: " + line);
 };
 
@@ -1331,24 +1331,15 @@ init = function() {
                 return;
             }
 
-            const payload = {
-                author,
-                rating: reviewSelectedRating,
-                category,
-                comment
-            };
-
-                        const subject = encodeURIComponent("New Dashboard Review: $category ($reviewSelectedRating/5 Stars)");
-            const body = encodeURIComponent("Author: $author
-Category: $category
-Rating: $reviewSelectedRating / 5 Stars
-
-Review Details:
-$comment");
-            window.location.href = "mailto:admin.env@example.com?subject=$subject&body=$body";
+            const subject = encodeURIComponent(`New Dashboard Review: ${category} (${reviewSelectedRating}/5 Stars)`);
+            const body = encodeURIComponent(`Author: ${author}\nCategory: ${category}\nRating: ${reviewSelectedRating} / 5 Stars\n\nReview Details:\n${comment}`);
+            window.location.href = `mailto:admin.env@example.com?subject=${subject}&body=${body}`;
             
             writeReviewModal.style.display = 'none';
             alert("Because the dashboard is hosted on GitHub Pages (static site), your review will be sent via email. The administrator will manually add it to the board.");
+            
+            submitReviewBtn.innerHTML = 'Submit Review';
+            submitReviewBtn.disabled = false;
         });
     }
 
@@ -3315,5 +3306,6 @@ function setupWasteFilters() {
         });
     }
 }
+
 
 
